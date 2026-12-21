@@ -1,0 +1,39 @@
+# Usage :
+#   docker compose run --rm dev npm install   # installer / mettre à jour les dépendances
+#   docker compose up -d dev                  # serveur de dev -> http://localhost:3000/Portfolio/
+#   docker compose stop dev                   # l'arrêter
+#   docker compose run --rm check             # mêmes vérifications que la CI GitHub
+
+x-app: &app
+  volumes:
+    - .:/app
+    # node_modules reste dans Linux : les binaires natifs (Tailwind, Rollup)
+    # ne se mélangent pas avec ceux de Windows.
+    - node_modules:/app/node_modules
+
+services:
+  dev:
+    <<: *app
+    build: { context: ., target: dev }
+    command: npm run dev -- --host 0.0.0.0
+    environment:
+      # Les changements de fichiers Windows -> conteneur ne remontent pas sans polling.
+      VITE_USE_POLLING: "true"
+    ports:
+      # 127.0.0.1 : accessible uniquement depuis ta machine, pas depuis le réseau.
+      # Port 3000 côté Windows : 5173 est dans une plage réservée par Hyper-V (5141-5240).
+      - "127.0.0.1:3000:5173"
+
+  check:
+    <<: *app
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+      # Types générés à part : le serveur de dev peut tourner pendant les vérifications
+      # (sinon les deux se disputent le verrou de .react-router/).
+      - /app/.react-router
+    build: { context: ., target: check }
+    command: bash scripts/check.sh
+
+volumes:
+  node_modules:

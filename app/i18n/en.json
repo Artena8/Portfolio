@@ -1,0 +1,161 @@
+{
+  "skipLink": "Skip to content",
+  "nav": {
+    "label": "Main navigation",
+    "projects": "Projects",
+    "journey": "Background",
+    "skills": "Skills",
+    "cv": "Resume",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "lang": {
+    "label": "Site language",
+    "fr": "Français",
+    "en": "English"
+  },
+  "profiles": {
+    "po": "Product Owner",
+    "ba": "Business Analyst",
+    "pmo": "PMO / IT Project Manager"
+  },
+  "periods": {
+    "BUT1": "Computer Science BUT, year 1",
+    "BUT2": "Computer Science BUT, year 2",
+    "BUT3": "Computer Science BUT, year 3",
+    "UTT1": "UTT engineering degree, semester 1",
+    "UTT2": "UTT engineering degree, semester 2",
+    "UTT3": "UTT engineering degree, semester 3",
+    "perso": "Personal project"
+  },
+  "hero": {
+    "availability": "6-month final-year internship from September 2027",
+    "rolesLabel": "Target roles:",
+    "tagline": "An engineering student in <b>Computer Science & Information Systems</b> at <b>UTT</b>, I am building a hybrid profile at the crossroads of technology, product and business needs. I aim to grow into a <b>Product Owner / business-side project owner</b> role where I can help design useful, high-performing digital products.",
+    "badgesLabel": "Certifications",
+    "cv": "My resume",
+    "cvDetail": "{{profile}}, PDF",
+    "contact": "Contact me",
+    "photoAlt": "Portrait of Hélèna Chevalier",
+    "continue": "Continue"
+  },
+  "top3": {
+    "title": "You are hiring for a…",
+    "for": "For a {{profile}} position",
+    "seeAll": "See all projects",
+    "announce": "Key projects for {{profile}}: {{list}}",
+    "proof": "Here is my proof, in three projects."
+  },
+  "journey": {
+    "title": "My journey, all the way to your company",
+    "open": "Open position",
+    "yourCompany": "Your company?",
+    "upcoming": "Upcoming",
+    "environment": "Tools:",
+    "kinds": {
+      "objectif": "Goal",
+      "mobilite": "International exchange",
+      "formation": "Education",
+      "experience": "Work experience"
+    },
+    "previous": "Previous steps",
+    "next": "Next steps",
+    "trackLabel": "Background timeline (scrolls horizontally)",
+    "points": "See the {{count}} key points",
+    "details": "See details"
+  },
+  "skills": {
+    "title": "Skills",
+    "legendTitle": "Levels:",
+    "levels": {
+      "1": "To consolidate",
+      "2": "To confirm",
+      "3": "Confirmed",
+      "4": "Mastered"
+    },
+    "levelSr": "Level {{level}} of 4: {{label}}",
+    "softTitle": "Soft skills, with evidence"
+  },
+  "certs": {
+    "title": "Certifications",
+    "verify": "Verify the certification"
+  },
+  "contact": {
+    "title": "Contact me",
+    "text": "Looking for a final-year intern for 6 months from September 2027? Write to me and I will get back to you quickly."
+  },
+  "projects": {
+    "title": "My projects",
+    "allProfiles": "All roles",
+    "countOf": "{{shown}} / {{total}} projects",
+    "keyProject": "Key project",
+    "empty": "No project matches",
+    "clearAll": "Clear all",
+    "frames": {
+      "utt": "Engineering degree (UTT)",
+      "but": "Computer Science BUT",
+      "perso": "Personal projects"
+    },
+    "sort": {
+      "label": "Sort:",
+      "recent": "most recent",
+      "oldest": "oldest",
+      "key": "key projects first"
+    },
+    "filters": {
+      "title": "Filters",
+      "clear": "Clear all ({{count}})",
+      "profile": "You are hiring for",
+      "tools": "Tools",
+      "frame": "Setting",
+      "search": "Search a skill",
+      "noMatch": "No skill found",
+      "open": "Filters ({{count}})",
+      "show_one": "Show {{count}} project",
+      "show_other": "Show {{count}} projects",
+      "active": "Active filters",
+      "remove": "Remove filter {{label}}",
+      "searchTools": "Search a tool",
+      "noToolMatch": "No tool found",
+      "skillsBusiness": "Business skills",
+      "skillsTechnical": "Technical skills"
+    }
+  },
+  "project": {
+    "readCase": "Read the case study",
+    "team": "Team",
+    "course": "Course {{code}}",
+    "repo": "Source code",
+    "caseSoon": "The detailed case study for this project is in progress.",
+    "back": "All projects",
+    "notFound": "This project does not exist or is no longer online.",
+    "sections": {
+      "context": "Context",
+      "problem": "Problem",
+      "role": "My role",
+      "approach": "Approach",
+      "deliverables": "Deliverables",
+      "outcome": "Outcome",
+      "highlights": "What it shows",
+      "skills": "Skills used",
+      "tools": "Tools"
+    },
+    "previous": "Previous project",
+    "next": "Next project",
+    "neighbours": "Other projects"
+  },
+  "footer": {
+    "contact": "Contact me",
+    "legal": "Legal notice",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "back": "Back to home"
+  },
+  "error": {
+    "title": "Oops!",
+    "text": "An unexpected error occurred."
+  }
+}

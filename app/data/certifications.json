@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pspo-1",
+    "icon": "scrum",
+    "title": {
+      "fr": "Professional Scrum Product Owner I (PSPO I)",
+      "en": "Professional Scrum Product Owner I (PSPO I)"
+    },
+    "issuer": "Scrum.org",
+    "date": "2026-05",
+    "badge": {
+      "title": {
+        "fr": "PSPO I",
+        "en": "PSPO I"
+      },
+      "detail": {
+        "fr": "Professional Scrum Product Owner, Scrum.org",
+        "en": "Professional Scrum Product Owner, Scrum.org"
+      }
+    }
+  },
+  {
+    "id": "anglais-c2",
+    "icon": "language",
+    "title": {
+      "fr": "Linguaskill Business : anglais C2 en compréhension orale et écrite",
+      "en": "Linguaskill Business: English C2 in listening and reading comprehension"
+    },
+    "issuer": "Cambridge English",
+    "date": "2026-01",
+    "badge": {
+      "title": {
+        "fr": "Linguaskill Business",
+        "en": "Linguaskill Business"
+      },
+      "detail": {
+        "fr": "Anglais C2 en compréhension orale et écrite",
+        "en": "English C2 in listening and reading comprehension"
+      }
+    }
+  },
+  {
+    "id": "pix",
+    "icon": "digital",
+    "title": {
+      "fr": "PIX, niveau Avancé 2 (670 points)",
+      "en": "PIX, Advanced 2 level (670 points)"
+    },
+    "issuer": "PIX",
+    "date": "2025"
+  }
+]

@@ -1,0 +1,775 @@
+[
+  {
+    "slug": "chillzone",
+    "title": "ChillZone",
+    "period": "BUT3",
+    "type": "academique",
+    "team": {
+      "fr": "Équipe de 6",
+      "en": "Team of 6"
+    },
+    "roles": [
+      {
+        "fr": "Product Owner",
+        "en": "Product Owner"
+      },
+      {
+        "fr": "Scrum Master",
+        "en": "Scrum Master"
+      },
+      {
+        "fr": "Développeuse",
+        "en": "Developer"
+      }
+    ],
+    "profiles": [
+      "po",
+      "pmo"
+    ],
+    "tools": [
+      "Jira",
+      "Confluence",
+      "Figma",
+      "Excel",
+      "React",
+      "React Native",
+      "Django",
+      "Docker"
+    ],
+    "summary": {
+      "fr": "ChillZone est une application pour simplifier la vie des étudiants : réservez salles, box acoustiques ou repas en un clic, consultez votre emploi du temps et repérez-vous facilement sur le campus. Administrateurs et pros gèrent tout via un backoffice intuitif.",
+      "en": "ChillZone is an app that makes student life easier: book rooms, soundproof booths or meals in one click, check your timetable and find your way around campus. Administrators and staff manage everything through an intuitive back office."
+    },
+    "links": {
+      "repo": "https://github.com/FC-Zen/ChillZone"
+    },
+    "published": true,
+    "image": {
+      "src": "img/projets/chillzone.png",
+      "alt": {
+        "fr": "Logo du projet ChillZone",
+        "en": "Logo of the ChillZone project"
+      }
+    },
+    "skills": [
+      "agilite",
+      "recueil-besoin",
+      "cadrage",
+      "outils-gestion-projet",
+      "prototypage",
+      "js-ts",
+      "python"
+    ],
+    "dates": {
+      "fr": "2024 – 2025",
+      "en": "2024 – 2025"
+    },
+    "caseStudy": {
+      "context": {
+        "fr": "Projet mené avec le CIPEN et l'IUT en maîtrise d'ouvrage (MOA).",
+        "en": "Project run with the CIPEN and the IUT as project owners (business side)."
+      },
+      "role": {
+        "fr": "Product Owner et cheffe de projet, interface avec la MOA.",
+        "en": "Product Owner and project lead, acting as the interface with the business owners."
+      },
+      "approach": [
+        {
+          "fr": "Recueil et formalisation du besoin du CIPEN et de l'IUT : cahier des charges fonctionnel.",
+          "en": "Gathered and formalised the CIPEN and IUT requirements: functional specifications."
+        },
+        {
+          "fr": "Cadrage : matrice RACI, matrice des risques, Gantt prévisionnel.",
+          "en": "Scoping: RACI matrix, risk matrix, forecast Gantt chart."
+        },
+        {
+          "fr": "Organisation de la réunion MOA/MOE.",
+          "en": "Organised the business/IT project meeting."
+        },
+        {
+          "fr": "Backlog de 69 user stories en 8 epics, livré en 11 sprints.",
+          "en": "Backlog of 69 user stories in 8 epics, delivered over 11 sprints."
+        }
+      ],
+      "deliverables": [
+        {
+          "fr": "Cahier des charges fonctionnel",
+          "en": "Functional specifications"
+        },
+        {
+          "fr": "Backlog de 69 user stories en 8 epics",
+          "en": "Backlog of 69 user stories in 8 epics"
+        },
+        {
+          "fr": "Matrice RACI, matrice des risques et Gantt prévisionnel",
+          "en": "RACI matrix, risk matrix and forecast Gantt chart"
+        }
+      ],
+      "outcome": {
+        "fr": "197 tickets Jira terminés sur 200, dont 58 portés personnellement.",
+        "en": "197 of 200 Jira tickets completed, 58 of them owned personally."
+      }
+    }
+  },
+  {
+    "slug": "oolyo",
+    "title": "Oolyo",
+    "period": "perso",
+    "type": "perso",
+    "team": {
+      "fr": "En solo",
+      "en": "Solo"
+    },
+    "roles": [
+      {
+        "fr": "Product Owner",
+        "en": "Product Owner"
+      },
+      {
+        "fr": "Développement full-stack",
+        "en": "Full-stack development"
+      },
+      {
+        "fr": "Déploiement",
+        "en": "Deployment"
+      }
+    ],
+    "profiles": [
+      "po"
+    ],
+    "tools": [
+      "FastAPI",
+      "PostgreSQL",
+      "Vite",
+      "Tailwind",
+      "Docker",
+      "GitHub Actions",
+      "Umami"
+    ],
+    "summary": {
+      "fr": "Site de recettes de cuisine que j'ai créé et que je fais vivre : en production avec de vrais comptes utilisateurs, sur mon propre serveur (VPS).",
+      "en": "A recipe website I created and run: in production with real user accounts, on my own server (VPS)."
+    },
+    "caseStudy": {
+      "role": {
+        "fr": "Créatrice du produit : Product Owner, développement full-stack et déploiement.",
+        "en": "Product creator: Product Owner, full-stack development and deployment."
+      },
+      "approach": [
+        {
+          "fr": "Priorisation du backlog, tri et qualification des bugs (QA).",
+          "en": "Backlog prioritisation, bug triage and qualification (QA)."
+        },
+        {
+          "fr": "Développement d'une API FastAPI et d'un front Vite.",
+          "en": "Built a FastAPI back end and a Vite front end."
+        },
+        {
+          "fr": "Déploiement Docker sur VPS, automatisé avec GitHub Actions.",
+          "en": "Docker deployment on a VPS, automated with GitHub Actions."
+        },
+        {
+          "fr": "Mesure d'audience avec Umami.",
+          "en": "Audience analytics with Umami."
+        },
+        {
+          "fr": "Audit d'accessibilité selon le RGAA.",
+          "en": "Accessibility audit against the RGAA (French accessibility standard)."
+        }
+      ],
+      "outcome": {
+        "fr": "Produit en production, utilisé par de vrais comptes utilisateurs.",
+        "en": "Product in production, used by real user accounts."
+      }
+    },
+    "published": true,
+    "skills": [
+      "recette",
+      "sql",
+      "integration",
+      "python",
+      "ci-cd",
+      "accessibilite"
+    ],
+    "dates": {
+      "fr": "2025 – 2026",
+      "en": "2025 – 2026"
+    }
+  },
+  {
+    "slug": "eg23",
+    "title": "Strat'UTT",
+    "course": "EG23",
+    "period": "UTT2",
+    "type": "academique",
+    "team": {
+      "fr": "Équipe de 2",
+      "en": "Team of 2"
+    },
+    "roles": [
+      {
+        "fr": "UI/UX",
+        "en": "UI/UX"
+      }
+    ],
+    "profiles": [
+      "po"
+    ],
+    "tools": [
+      "Figma"
+    ],
+    "summary": {
+      "fr": "Prototype Figma d'une interface de jeu, avec l'intégration d'un entretien UX.",
+      "en": "Figma prototype of a game interface, built on the findings of a UX interview."
+    },
+    "published": true,
+    "skills": [
+      "prototypage",
+      "entretiens-utilisateurs"
+    ]
+  },
+  {
+    "slug": "if14",
+    "title": "Modélisation d'une brasserie artisanale – recueil des besoins terrain",
+    "course": "IF14",
+    "period": "UTT1",
+    "dates": {
+      "fr": "2025",
+      "en": "2025"
+    },
+    "type": "academique",
+    "team": {
+      "fr": "Binôme",
+      "en": "Pair project"
+    },
+    "roles": [
+      {
+        "fr": "Analyste métier (AMOA)",
+        "en": "Business analyst"
+      }
+    ],
+    "profiles": [
+      "ba"
+    ],
+    "skills": [
+      "recueil-besoin",
+      "uml"
+    ],
+    "summary": {
+      "fr": "Entretien semi-directif avec un brasseur d'un restaurant-brasserie franchisé, puis modélisation de son organisation, de ses flux et de ses métiers.",
+      "en": "Semi-structured interview with a brewer at a franchised brewpub, followed by models of its organisation, flows and roles."
+    },
+    "caseStudy": {
+      "context": {
+        "fr": "Comprendre et modéliser le fonctionnement réel d'une organisation à partir d'un entretien de terrain. Terrain choisi : l'atelier de brassage d'un restaurant-brasserie franchisé. On pense d'abord au restaurant, mais l'activité cœur est la fabrication de la bière.",
+        "en": "Understand and model how a real organisation works, based on a field interview. Chosen field: the brewing workshop of a franchised brewpub. You first think of the restaurant, but the core activity is brewing beer."
+      },
+      "role": {
+        "fr": "Analyste métier, en binôme : de la prise de contact à la modélisation.",
+        "en": "Business analyst, working in a pair: from first contact to modelling."
+      },
+      "approach": [
+        {
+          "fr": "Prise de contact et argumentaire pour convaincre l'interlocuteur : pourquoi lui, ce que nous attendions, la durée (40 min à 1 h) et le cadre de confidentialité.",
+          "en": "Reached out and made the case to the interviewee: why them, what we expected, the length (40 min to 1 h) and the confidentiality terms."
+        },
+        {
+          "fr": "Guide d'entretien construit à partir d'hypothèses (produits, acteurs externes, métiers, activités), avec une question d'ouverture, « Comment fabriquez-vous de la bière ? », puis des relances par thème.",
+          "en": "Built an interview guide from hypotheses (products, external stakeholders, roles, activities), with an opening question, \"How do you brew beer?\", then follow-ups by theme."
+        },
+        {
+          "fr": "Cadrage du périmètre avec l'enseignant : la brasserie plutôt que l'ensemble du restaurant.",
+          "en": "Agreed the scope with the teacher: the brewery rather than the whole restaurant."
+        },
+        {
+          "fr": "Entretien semi-directif avec un brasseur, enregistré puis retranscrit ; l'enregistrement a été détruit après la retranscription.",
+          "en": "Semi-structured interview with a brewer, recorded then transcribed; the recording was destroyed after transcription."
+        },
+        {
+          "fr": "Confrontation des hypothèses avec le terrain, puis modélisation.",
+          "en": "Checked the hypotheses against the field, then modelled."
+        }
+      ],
+      "deliverables": [
+        {
+          "fr": "Diagramme de classes des objets métier : matières premières, matériel, cuves et machines, appareils d'analyse.",
+          "en": "Class diagram of the business objects: raw materials, equipment, tanks and machines, testing devices."
+        },
+        {
+          "fr": "Diagramme des flux, du concassage du grain à la vente (fût, bouteille, comptoir), avec le laboratoire d'analyse, la déclaration de production aux douanes et le don de drêche.",
+          "en": "Flow diagram, from milling the grain to sales (keg, bottle, bar), including the testing lab, the production declaration to customs and the donation of spent grain."
+        },
+        {
+          "fr": "Organigramme selon Mintzberg : siège, direction de la franchise, animateur brasserie, brasseurs, salle, prestataires externes.",
+          "en": "Organisation chart following Mintzberg: head office, franchise management, brewery coordinator, brewers, front of house, external suppliers."
+        },
+        {
+          "fr": "Deux diagrammes des tâches, « brassage d'une cuvée » et « création d'une nouvelle recette », avec leurs points de décision.",
+          "en": "Two task diagrams, \"brewing a batch\" and \"creating a new recipe\", with their decision points."
+        }
+      ],
+      "highlights": [
+        {
+          "fr": "Recueil du besoin auprès d'un vrai acteur métier",
+          "en": "Requirements gathered from a real business stakeholder"
+        },
+        {
+          "fr": "Formalisation des processus",
+          "en": "Process formalisation"
+        },
+        {
+          "fr": "Modélisation UML",
+          "en": "UML modelling"
+        },
+        {
+          "fr": "Cadrage du périmètre",
+          "en": "Scoping"
+        }
+      ]
+    },
+    "published": true
+  },
+  {
+    "slug": "nf21",
+    "title": "Respiratory Risk Analytics – étude pollution et santé",
+    "course": "NF21",
+    "period": "UTT1",
+    "type": "academique",
+    "team": {
+      "fr": "Équipe de 6",
+      "en": "Team of 6"
+    },
+    "roles": [
+      {
+        "fr": "Business analyst",
+        "en": "Business analyst"
+      }
+    ],
+    "profiles": [
+      "ba"
+    ],
+    "summary": {
+      "fr": "Étude du lien entre pollution de l'air et maladies respiratoires (197 pays, entre 1980 et 2022) pour un commanditaire simulé, l'ARS, selon la méthode CRISP-DM.",
+      "en": "Study of the link between air pollution and respiratory diseases (197 countries, 1980 to 2022) for a simulated client, the regional health agency (ARS), using the CRISP-DM method."
+    },
+    "published": true,
+    "skills": [
+      "business-analysis",
+      "tableaux-de-bord"
+    ],
+    "dates": {
+      "fr": "2025",
+      "en": "2025"
+    },
+    "tools": [
+      "Excel",
+      "Omniscope"
+    ],
+    "caseStudy": {
+      "context": {
+        "fr": "Étude du lien entre pollution de l'air et maladies respiratoires (197 pays, entre 1980 et 2022) pour un commanditaire simulé, l'ARS.",
+        "en": "Study of the link between air pollution and respiratory diseases (197 countries, 1980 to 2022) for a simulated client, the regional health agency (ARS)."
+      },
+      "role": {
+        "fr": "Business analyst : phase de compréhension du besoin métier (Business Understanding) et recherche des données.",
+        "en": "Business analyst: Business Understanding phase and data sourcing."
+      },
+      "approach": [
+        {
+          "fr": "Méthode CRISP-DM.",
+          "en": "CRISP-DM method."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "if19",
+    "title": "Méthodes agiles en administration – étude organisationnelle",
+    "course": "IF19",
+    "period": "UTT3",
+    "type": "academique",
+    "team": {
+      "fr": "Équipe de 4",
+      "en": "Team of 4"
+    },
+    "roles": [
+      {
+        "fr": "Chargée d'étude",
+        "en": "Research analyst"
+      }
+    ],
+    "profiles": [
+      "ba",
+      "pmo"
+    ],
+    "summary": {
+      "fr": "Analyse de l'adoption des méthodes agiles dans une administration publique, de ses freins et des leviers d'adaptation.",
+      "en": "Analysis of how agile methods are adopted in a public administration, the obstacles and the levers for adapting them."
+    },
+    "published": true,
+    "skills": [
+      "agilite",
+      "documentation"
+    ],
+    "dates": {
+      "fr": "2026",
+      "en": "2026"
+    },
+    "tools": [
+      "Suite Office"
+    ]
+  },
+  {
+    "slug": "pimpmypaids",
+    "title": "PimpMyPaids",
+    "period": "BUT2",
+    "dates": {
+      "fr": "sept.–déc. 2023",
+      "en": "Sept.–Dec. 2023"
+    },
+    "type": "academique",
+    "team": {
+      "fr": "Équipe de 5",
+      "en": "Team of 5"
+    },
+    "roles": [
+      {
+        "fr": "Scrum Master",
+        "en": "Scrum Master"
+      },
+      {
+        "fr": "Développeuse",
+        "en": "Developer"
+      }
+    ],
+    "profiles": [
+      "pmo"
+    ],
+    "tools": [
+      "Jira",
+      "PHP",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "summary": {
+      "fr": "PimpMyPaids est un portail web spécialisé pour permettre aux clients, qu'ils soient des entreprises ou des commerçants, de consulter leurs comptes et de suivre leurs transactions financières quotidiennes.",
+      "en": "PimpMyPaids is a dedicated web portal that lets clients, whether companies or retailers, view their accounts and follow their daily financial transactions."
+    },
+    "links": {
+      "repo": "https://github.com/FC-Rats/PimpMyPaids"
+    },
+    "published": true,
+    "image": {
+      "src": "img/projets/pimpmypaids.png",
+      "alt": {
+        "fr": "Logo du projet PimpMyPaids",
+        "en": "Logo of the PimpMyPaids project"
+      }
+    },
+    "skills": [
+      "agilite",
+      "outils-gestion-projet",
+      "recette",
+      "integration",
+      "php"
+    ],
+    "caseStudy": {
+      "role": {
+        "fr": "Scrum Master et développeuse front, dans une équipe de 5.",
+        "en": "Scrum Master and front-end developer, in a team of 5."
+      },
+      "approach": [
+        {
+          "fr": "Backlog et user stories sous Jira.",
+          "en": "Backlog and user stories in Jira."
+        },
+        {
+          "fr": "Planification des sprints.",
+          "en": "Sprint planning."
+        },
+        {
+          "fr": "Tests croisés avant chaque démo.",
+          "en": "Peer testing before each demo."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "links-awordkening",
+    "title": "Links Awordkening",
+    "period": "BUT2",
+    "type": "academique",
+    "roles": [
+      {
+        "fr": "Scrum Master",
+        "en": "Scrum Master"
+      },
+      {
+        "fr": "Graphiste",
+        "en": "Graphic designer"
+      },
+      {
+        "fr": "Développeuse",
+        "en": "Developer"
+      }
+    ],
+    "profiles": [
+      "po",
+      "pmo"
+    ],
+    "tools": [
+      "Jira",
+      "Confluence",
+      "Docker",
+      "React",
+      "PHP",
+      "Python",
+      "Java",
+      "C",
+      "SQL"
+    ],
+    "summary": {
+      "fr": "« Links Awordkening : Where Words Unite ! » est un jeu en ligne dans lequel vous devez défier votre esprit avec des chaînes de mots et explorer un monde de mots similaires pour relever le défi ultime du langage !",
+      "en": "\"Links Awordkening: Where Words Unite!\" is an online game where you challenge your mind with word chains and explore a world of similar words to take on the ultimate language challenge!"
+    },
+    "links": {
+      "repo": "https://github.com/FC-Rats/Links-Awordkening"
+    },
+    "published": true,
+    "image": {
+      "src": "img/projets/links-awordkening.png",
+      "alt": {
+        "fr": "Logo du projet Links Awordkening",
+        "en": "Logo of the Links Awordkening project"
+      }
+    },
+    "skills": [
+      "outils-gestion-projet",
+      "prototypage",
+      "js-ts",
+      "php",
+      "python",
+      "java",
+      "c",
+      "sql",
+      "ci-cd"
+    ]
+  },
+  {
+    "slug": "dashboard-cnil",
+    "title": "Tableau de bord des contrôles de la CNIL",
+    "period": "BUT2",
+    "type": "academique",
+    "roles": [],
+    "profiles": [
+      "ba"
+    ],
+    "tools": [
+      "PHP",
+      "SQL",
+      "Python"
+    ],
+    "summary": {
+      "fr": "Création d'un tableau de bord qui synthétise les données des contrôles de la CNIL sur 5 ans.",
+      "en": "Built a dashboard summarising 5 years of inspection data from the CNIL (French data protection authority)."
+    },
+    "published": true,
+    "image": {
+      "src": "img/projets/dashboard-cnil.png",
+      "alt": {
+        "fr": "Logo du projet Tableau de bord des contrôles de la CNIL",
+        "en": "Logo of the Tableau de bord des contrôles de la CNIL project"
+      }
+    },
+    "skills": [
+      "tableaux-de-bord",
+      "sql",
+      "php",
+      "python"
+    ]
+  },
+  {
+    "slug": "backpack-hero",
+    "title": "Backpack Hero (remake)",
+    "period": "BUT1",
+    "type": "academique",
+    "roles": [],
+    "profiles": [],
+    "tools": [
+      "Java"
+    ],
+    "summary": {
+      "fr": "Remake d'un jeu roguelike : le joueur parcourt un donjon avec son sac à dos et affronte les monstres grâce à ses trésors.",
+      "en": "Remake of a roguelike game: the player explores a dungeon with their backpack and fights monsters using their treasures."
+    },
+    "links": {
+      "repo": "https://github.com/InkyYuu/Backpack-Hero"
+    },
+    "published": true,
+    "team": {
+      "fr": "Binôme",
+      "en": "Pair project"
+    },
+    "image": {
+      "src": "img/projets/backpack-hero.png",
+      "alt": {
+        "fr": "Logo du projet Backpack Hero (remake)",
+        "en": "Logo of the Backpack Hero (remake) project"
+      }
+    },
+    "skills": [
+      "java",
+      "poo-mvc"
+    ]
+  },
+  {
+    "slug": "splaaatball",
+    "title": "Splaaatball",
+    "period": "BUT1",
+    "type": "academique",
+    "roles": [
+      {
+        "fr": "Développeuse",
+        "en": "Developer"
+      },
+      {
+        "fr": "Community Manager",
+        "en": "Community manager"
+      },
+      {
+        "fr": "Marketing Manager",
+        "en": "Marketing manager"
+      }
+    ],
+    "profiles": [],
+    "tools": [
+      "Python"
+    ],
+    "summary": {
+      "fr": "Jeu « Guerre de territoire » implémenté en Python pour 2 joueurs. Placez vos pions de couleur pour recouvrir un maximum l'écran et gagner la partie !",
+      "en": "\"Territory war\" game in Python for 2 players. Place your coloured pieces to cover as much of the screen as possible and win the game!"
+    },
+    "links": {
+      "repo": "https://github.com/InkyYuu/Splaaatball"
+    },
+    "published": true,
+    "team": {
+      "fr": "Binôme",
+      "en": "Pair project"
+    },
+    "image": {
+      "src": "img/projets/splaaatball.png",
+      "alt": {
+        "fr": "Logo du projet Splaaatball",
+        "en": "Logo of the Splaaatball project"
+      }
+    },
+    "skills": [
+      "python"
+    ]
+  },
+  {
+    "slug": "graphes-automates",
+    "title": "Graphes & Automates",
+    "period": "BUT1",
+    "type": "academique",
+    "roles": [],
+    "profiles": [],
+    "tools": [
+      "Python"
+    ],
+    "summary": {
+      "fr": "Implémentation en Python des principaux algorithmes de graphes pour explorer un programme.",
+      "en": "Python implementation of the main graph algorithms to explore a program."
+    },
+    "links": {
+      "repo": "https://github.com/InkyYuu/Graphes"
+    },
+    "published": true,
+    "team": {
+      "fr": "Binôme",
+      "en": "Pair project"
+    },
+    "image": {
+      "src": "img/projets/graphes-automates.svg",
+      "alt": {
+        "fr": "Logo du projet Graphes & Automates",
+        "en": "Logo of the Graphes & Automates project"
+      }
+    },
+    "skills": [
+      "python"
+    ]
+  },
+  {
+    "slug": "site-unesco-grenade",
+    "title": "Site web Grenade (UNESCO)",
+    "period": "BUT1",
+    "type": "academique",
+    "roles": [],
+    "profiles": [],
+    "tools": [
+      "HTML",
+      "CSS",
+      "PHP",
+      "JavaScript"
+    ],
+    "summary": {
+      "fr": "Site web réalisé pour un projet de revalorisation d'un site UNESCO de la péninsule Ibérique.",
+      "en": "Website built for a project promoting a UNESCO site on the Iberian Peninsula."
+    },
+    "links": {
+      "repo": "https://github.com/FC-FLEM/SAE-UNESCO-RENDU-1"
+    },
+    "published": true,
+    "image": {
+      "src": "img/projets/site-unesco-grenade.png",
+      "alt": {
+        "fr": "Logo du projet Site web Grenade (UNESCO)",
+        "en": "Logo of the Site web Grenade (UNESCO) project"
+      }
+    },
+    "skills": [
+      "integration",
+      "php"
+    ]
+  },
+  {
+    "slug": "script-comptabilite",
+    "title": "Script de comptabilité",
+    "period": "perso",
+    "type": "perso",
+    "roles": [],
+    "profiles": [],
+    "tools": [
+      "Python"
+    ],
+    "summary": {
+      "fr": "Programmes Python pour calculer l'amortissement linéaire et dégressif et établir la balance, formatés pour un affichage sur calculatrice.",
+      "en": "Python programs that compute straight-line and declining-balance depreciation and draw up the trial balance, formatted for a calculator display."
+    },
+    "links": {
+      "repo": "https://github.com/InkyYuu/Comptabilite"
+    },
+    "published": true,
+    "team": {
+      "fr": "Binôme",
+      "en": "Pair project"
+    },
+    "dates": {
+      "fr": "2023",
+      "en": "2023"
+    },
+    "image": {
+      "src": "img/projets/script-comptabilite.png",
+      "alt": {
+        "fr": "Logo du projet Script de comptabilité",
+        "en": "Logo of the Script de comptabilité project"
+      }
+    },
+    "skills": [
+      "python"
+    ]
+  }
+]

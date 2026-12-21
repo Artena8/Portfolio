@@ -1,0 +1,161 @@
+{
+  "skipLink": "Aller au contenu",
+  "nav": {
+    "label": "Navigation principale",
+    "projects": "Projets",
+    "journey": "Parcours",
+    "skills": "Compétences",
+    "cv": "CV",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "lang": {
+    "label": "Langue du site",
+    "fr": "Français",
+    "en": "English"
+  },
+  "profiles": {
+    "po": "Product Owner",
+    "ba": "Business Analyst / AMOA",
+    "pmo": "PMO / Chef de projet SI"
+  },
+  "periods": {
+    "BUT1": "BUT Informatique, 1re année",
+    "BUT2": "BUT Informatique, 2e année",
+    "BUT3": "BUT Informatique, 3e année",
+    "UTT1": "Ingénieur UTT, 1er semestre",
+    "UTT2": "Ingénieur UTT, 2e semestre",
+    "UTT3": "Ingénieur UTT, 3e semestre",
+    "perso": "Projet personnel"
+  },
+  "hero": {
+    "availability": "Stage de fin d'études de 6 mois, dès septembre 2027",
+    "rolesLabel": "Métiers visés :",
+    "tagline": "Étudiante ingénieure en <b>Informatique & Systèmes d’Information</b> à l’<b>UTT</b>, je développe un profil hybride à l’interface entre technologie, produit et enjeux métier. Je cherche à évoluer vers un rôle de <b>Product Owner / MOA</b> où je pourrai contribuer à la conception de produits numériques utiles et performants.",
+    "badgesLabel": "Certifications",
+    "cv": "Mon CV",
+    "cvDetail": "{{profile}}, PDF",
+    "contact": "Me contacter",
+    "photoAlt": "Portrait d'Hélèna Chevalier",
+    "continue": "Continuer"
+  },
+  "top3": {
+    "title": "Vous recrutez pour un poste de…",
+    "for": "Pour un poste de {{profile}}",
+    "seeAll": "Voir tous les projets",
+    "announce": "Projets clés pour {{profile}} : {{list}}",
+    "proof": "Voici mes preuves, en trois projets."
+  },
+  "journey": {
+    "title": "Mon parcours, jusqu'à votre entreprise",
+    "open": "À pourvoir",
+    "yourCompany": "Votre entreprise ?",
+    "upcoming": "À venir",
+    "environment": "Environnement :",
+    "kinds": {
+      "objectif": "Objectif",
+      "mobilite": "Mobilité internationale",
+      "formation": "Formation",
+      "experience": "Expérience professionnelle"
+    },
+    "previous": "Étapes précédentes",
+    "next": "Étapes suivantes",
+    "trackLabel": "Frise du parcours (défilement horizontal)",
+    "points": "Voir les {{count}} points clés",
+    "details": "Voir le détail"
+  },
+  "skills": {
+    "title": "Compétences",
+    "legendTitle": "Niveaux :",
+    "levels": {
+      "1": "À consolider",
+      "2": "À confirmer",
+      "3": "Confirmée",
+      "4": "Maîtrisée"
+    },
+    "levelSr": "Niveau {{level}} sur 4 : {{label}}",
+    "softTitle": "Qualités, preuves à l'appui"
+  },
+  "certs": {
+    "title": "Certifications",
+    "verify": "Vérifier la certification"
+  },
+  "contact": {
+    "title": "Me contacter",
+    "text": "Vous recrutez une stagiaire de fin d'études pour 6 mois à partir de septembre 2027 ? Écrivez-moi, je vous réponds rapidement."
+  },
+  "projects": {
+    "title": "Mes projets",
+    "allProfiles": "Tous les profils",
+    "countOf": "{{shown}} / {{total}} projets",
+    "keyProject": "Projet clé",
+    "empty": "Aucun projet ne correspond",
+    "clearAll": "Tout effacer",
+    "frames": {
+      "utt": "Cycle ingénieur (UTT)",
+      "but": "BUT Informatique",
+      "perso": "Projets personnels"
+    },
+    "sort": {
+      "label": "Trier :",
+      "recent": "plus récents",
+      "oldest": "plus anciens",
+      "key": "projets clés d'abord"
+    },
+    "filters": {
+      "title": "Filtres",
+      "clear": "Tout effacer ({{count}})",
+      "profile": "Vous recrutez pour",
+      "tools": "Outils",
+      "frame": "Cadre",
+      "search": "Rechercher une compétence",
+      "noMatch": "Aucune compétence trouvée",
+      "open": "Filtres ({{count}})",
+      "show_one": "Voir {{count}} projet",
+      "show_other": "Voir {{count}} projets",
+      "active": "Filtres actifs",
+      "remove": "Retirer le filtre {{label}}",
+      "searchTools": "Rechercher un outil",
+      "noToolMatch": "Aucun outil trouvé",
+      "skillsBusiness": "Compétences métier",
+      "skillsTechnical": "Compétences techniques"
+    }
+  },
+  "project": {
+    "readCase": "Lire l'étude de cas",
+    "team": "Équipe",
+    "course": "UE {{code}}",
+    "repo": "Code source",
+    "caseSoon": "L'étude de cas détaillée de ce projet est en préparation.",
+    "back": "Tous les projets",
+    "notFound": "Ce projet n'existe pas ou n'est plus en ligne.",
+    "sections": {
+      "context": "Contexte",
+      "problem": "Problème",
+      "role": "Mon rôle",
+      "approach": "Démarche",
+      "deliverables": "Livrables",
+      "outcome": "Résultat",
+      "highlights": "Ce que ça montre",
+      "skills": "Compétences mobilisées",
+      "tools": "Outils"
+    },
+    "previous": "Projet précédent",
+    "next": "Projet suivant",
+    "neighbours": "Autres projets"
+  },
+  "footer": {
+    "contact": "Me contacter",
+    "legal": "Mentions légales",
+    "rights": "Tous droits réservés."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page demandée n'existe pas.",
+    "back": "Retour à l'accueil"
+  },
+  "error": {
+    "title": "Oups !",
+    "text": "Une erreur inattendue est survenue."
+  }
+}

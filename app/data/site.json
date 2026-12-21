@@ -1,0 +1,30 @@
+{
+  "name": "Hélèna Chevalier",
+  "email": "helena.chevalier@utt.fr",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/h%C3%A9l%C3%A9na-chevalier-720085236/",
+    "github": "https://github.com/Artena8"
+  },
+  "cv": {
+    "po": "cv/cv-po.pdf",
+    "ba": "cv/cv-ba.pdf",
+    "pmo": "cv/cv-pmo.pdf"
+  },
+  "top3": {
+    "po": [
+      "chillzone",
+      "oolyo",
+      "eg23"
+    ],
+    "ba": [
+      "if14",
+      "nf21",
+      "if19"
+    ],
+    "pmo": [
+      "chillzone",
+      "if19",
+      "pimpmypaids"
+    ]
+  }
+}

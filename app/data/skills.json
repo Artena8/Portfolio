@@ -1,0 +1,436 @@
+[
+  {
+    "id": "pilotage",
+    "title": {
+      "fr": "Pilotage & agilité",
+      "en": "Delivery & agility"
+    },
+    "tagline": {
+      "fr": "Cadrer, prioriser, livrer",
+      "en": "Scope, prioritise, deliver"
+    },
+    "items": [
+      {
+        "id": "agilite",
+        "label": {
+          "fr": "Méthodes agiles",
+          "en": "Agile methods"
+        },
+        "short": {
+          "fr": "Méthodes agiles",
+          "en": "Agile methods"
+        },
+        "details": "Scrum",
+        "level": 3
+      },
+      {
+        "id": "recueil-besoin",
+        "label": {
+          "fr": "Recueil et formalisation du besoin",
+          "en": "Requirements elicitation and specification"
+        },
+        "short": {
+          "fr": "Recueil du besoin",
+          "en": "Requirements"
+        },
+        "details": "entretiens, user stories",
+        "level": 3
+      },
+      {
+        "id": "cadrage",
+        "label": {
+          "fr": "Cadrage et planification",
+          "en": "Scoping and planning"
+        },
+        "short": {
+          "fr": "Cadrage et planification",
+          "en": "Scoping and planning"
+        },
+        "details": "Gantt, RACI, matrice des risques",
+        "level": 2
+      },
+      {
+        "id": "recette",
+        "label": {
+          "fr": "Recette et suivi des anomalies",
+          "en": "Acceptance testing and defect tracking"
+        },
+        "short": {
+          "fr": "Recette et anomalies",
+          "en": "Testing and defects"
+        },
+        "details": "tests fonctionnels, **Jira**, Mantis",
+        "level": 3
+      },
+      {
+        "id": "documentation",
+        "label": {
+          "fr": "Documentation fonctionnelle et technique",
+          "en": "Functional and technical documentation"
+        },
+        "short": {
+          "fr": "Documentation",
+          "en": "Documentation"
+        },
+        "details": "Confluence",
+        "level": 3
+      },
+      {
+        "id": "outils-gestion-projet",
+        "label": {
+          "fr": "Outils de gestion de projet",
+          "en": "Project management tools"
+        },
+        "short": {
+          "fr": "Outils de gestion de projet",
+          "en": "PM tools"
+        },
+        "details": "suite Atlassian (**Jira**, Confluence), Wrike, Monday, Asana",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "id": "donnees",
+    "title": {
+      "fr": "Données & analyse",
+      "en": "Data & analysis"
+    },
+    "tagline": {
+      "fr": "Structurer et faire parler les données",
+      "en": "Structure data and make it speak"
+    },
+    "items": [
+      {
+        "id": "sql",
+        "label": {
+          "fr": "SQL et bases relationnelles",
+          "en": "SQL and relational databases"
+        },
+        "short": {
+          "fr": "SQL",
+          "en": "SQL"
+        },
+        "details": "PostgreSQL, MySQL",
+        "level": 3
+      },
+      {
+        "id": "nosql",
+        "label": {
+          "fr": "Bases NoSQL",
+          "en": "NoSQL databases"
+        },
+        "short": {
+          "fr": "NoSQL",
+          "en": "NoSQL"
+        },
+        "level": 2
+      },
+      {
+        "id": "uml",
+        "label": {
+          "fr": "Modélisation UML et des processus",
+          "en": "UML and process modelling"
+        },
+        "short": {
+          "fr": "Modélisation UML",
+          "en": "UML modelling"
+        },
+        "level": 3
+      },
+      {
+        "id": "tableaux-de-bord",
+        "label": {
+          "fr": "Tableaux de bord",
+          "en": "Dashboards"
+        },
+        "short": {
+          "fr": "Tableaux de bord",
+          "en": "Dashboards"
+        },
+        "details": "Excel, Power BI",
+        "level": 2
+      },
+      {
+        "id": "business-analysis",
+        "label": {
+          "fr": "Business analysis",
+          "en": "Business analysis"
+        },
+        "short": {
+          "fr": "Business analysis",
+          "en": "Business analysis"
+        },
+        "details": "CRISP-DM",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": "ux",
+    "title": {
+      "fr": "Conception UI/UX",
+      "en": "UI/UX design"
+    },
+    "tagline": {
+      "fr": "Penser l'expérience utilisateur",
+      "en": "Design the user experience"
+    },
+    "items": [
+      {
+        "id": "prototypage",
+        "label": {
+          "fr": "Prototypage d'interfaces",
+          "en": "Interface prototyping"
+        },
+        "short": {
+          "fr": "Prototypage",
+          "en": "Prototyping"
+        },
+        "details": "Figma",
+        "level": 3
+      },
+      {
+        "id": "entretiens-utilisateurs",
+        "label": {
+          "fr": "Entretiens utilisateurs et conception centrée utilisateur",
+          "en": "User interviews and user-centred design"
+        },
+        "short": {
+          "fr": "Entretiens utilisateurs",
+          "en": "User interviews"
+        },
+        "level": 2
+      },
+      {
+        "id": "accessibilite",
+        "label": {
+          "fr": "Accessibilité",
+          "en": "Accessibility"
+        },
+        "short": {
+          "fr": "Accessibilité",
+          "en": "Accessibility"
+        },
+        "details": "RGAA",
+        "level": 1
+      },
+      {
+        "id": "ecoconception",
+        "label": {
+          "fr": "Écoconception et mesure d'impact",
+          "en": "Eco-design and impact measurement"
+        },
+        "short": {
+          "fr": "Écoconception",
+          "en": "Eco-design"
+        },
+        "details": "EcoIndex, GreenFrame",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": "front",
+    "title": {
+      "fr": "Développement Front-End",
+      "en": "Front-end development"
+    },
+    "tagline": {
+      "fr": "Interfaces et interactions",
+      "en": "Interfaces and interactions"
+    },
+    "items": [
+      {
+        "id": "integration",
+        "label": {
+          "fr": "Intégration web",
+          "en": "Web integration"
+        },
+        "short": {
+          "fr": "Intégration web",
+          "en": "Web integration"
+        },
+        "details": "HTML, CSS, Tailwind",
+        "level": 3
+      },
+      {
+        "id": "js-ts",
+        "label": {
+          "fr": "JavaScript / TypeScript",
+          "en": "JavaScript / TypeScript"
+        },
+        "short": {
+          "fr": "JavaScript / TypeScript",
+          "en": "JavaScript / TypeScript"
+        },
+        "details": "React",
+        "level": 3
+      },
+      {
+        "id": "low-code",
+        "label": {
+          "fr": "Low-code",
+          "en": "Low-code"
+        },
+        "short": {
+          "fr": "Low-code",
+          "en": "Low-code"
+        },
+        "details": "Power Apps, Power Automate",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "back",
+    "title": {
+      "fr": "Développement Back-End",
+      "en": "Back-end development"
+    },
+    "tagline": {
+      "fr": "Logique applicative",
+      "en": "Application logic"
+    },
+    "items": [
+      {
+        "id": "python",
+        "label": {
+          "fr": "Python",
+          "en": "Python"
+        },
+        "short": {
+          "fr": "Python",
+          "en": "Python"
+        },
+        "details": "FastAPI, Django",
+        "level": 3
+      },
+      {
+        "id": "csharp",
+        "label": {
+          "fr": "C# / .NET 8",
+          "en": "C# / .NET 8"
+        },
+        "short": {
+          "fr": "C# / .NET",
+          "en": "C# / .NET"
+        },
+        "level": 2
+      },
+      {
+        "id": "php",
+        "label": {
+          "fr": "PHP",
+          "en": "PHP"
+        },
+        "short": {
+          "fr": "PHP",
+          "en": "PHP"
+        },
+        "level": 2
+      },
+      {
+        "id": "java",
+        "label": {
+          "fr": "Java",
+          "en": "Java"
+        },
+        "short": {
+          "fr": "Java",
+          "en": "Java"
+        },
+        "level": 2
+      },
+      {
+        "id": "c",
+        "label": {
+          "fr": "C",
+          "en": "C"
+        },
+        "short": {
+          "fr": "C",
+          "en": "C"
+        },
+        "level": 1
+      },
+      {
+        "id": "poo-mvc",
+        "label": {
+          "fr": "Conception logicielle",
+          "en": "Software design"
+        },
+        "short": {
+          "fr": "Conception logicielle",
+          "en": "Software design"
+        },
+        "details": "POO, MVC",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "outillage",
+    "title": {
+      "fr": "Outillage & environnement",
+      "en": "Tooling & environment"
+    },
+    "tagline": {
+      "fr": "Versionner et déployer",
+      "en": "Version and deploy"
+    },
+    "items": [
+      {
+        "id": "git",
+        "label": {
+          "fr": "Gestion de versions",
+          "en": "Version control"
+        },
+        "short": {
+          "fr": "Gestion de versions",
+          "en": "Version control"
+        },
+        "details": "Git, GitHub, SVN",
+        "level": 3
+      },
+      {
+        "id": "bureautique",
+        "label": {
+          "fr": "Excel, PowerPoint",
+          "en": "Excel, PowerPoint"
+        },
+        "short": {
+          "fr": "Excel, PowerPoint",
+          "en": "Excel, PowerPoint"
+        },
+        "level": 3
+      },
+      {
+        "id": "ci-cd",
+        "label": {
+          "fr": "CI/CD et conteneurs",
+          "en": "CI/CD and containers"
+        },
+        "short": {
+          "fr": "CI/CD et conteneurs",
+          "en": "CI/CD and containers"
+        },
+        "details": "GitHub Actions, Docker",
+        "level": 2
+      },
+      {
+        "id": "systemes",
+        "label": {
+          "fr": "Systèmes",
+          "en": "Operating systems"
+        },
+        "short": {
+          "fr": "Systèmes",
+          "en": "Operating systems"
+        },
+        "details": "Linux, Windows",
+        "level": 2
+      }
+    ]
+  }
+]

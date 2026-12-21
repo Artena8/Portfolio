@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Modèle de l'image d'aperçu (LinkedIn, messageries) : 1200 × 630. Regénérer avec scripts/make-og-image.sh -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Lexend"; src: url("../node_modules/@fontsource-variable/lexend/files/lexend-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Red Hat Text"; src: url("../node_modules/@fontsource-variable/red-hat-text/files/red-hat-text-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; }
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #2a1250; color: #fff; font-family: "Red Hat Text", sans-serif; }
+  .wrap { box-sizing: border-box; height: 100%; padding: 72px 80px; display: flex; align-items: center; gap: 64px; }
+  .text { flex: 1; display: flex; flex-direction: column; gap: 22px; }
+  .chip { align-self: flex-start; border: 2px solid #c9b5f7; color: #e4d8fd; border-radius: 999px; padding: 8px 20px; font-size: 24px; }
+  h1 { margin: 0; font-family: "Lexend", sans-serif; font-weight: 700; font-size: 76px; line-height: 1.05; text-transform: uppercase; }
+  .roles { font-family: "Lexend", sans-serif; font-weight: 600; font-size: 32px; color: #c9b5f7; line-height: 1.35; }
+  .badges { display: flex; gap: 14px; }
+  .badge { background: #3d1f6b; color: #e4d8fd; border-radius: 14px; padding: 10px 18px; font-size: 22px; font-weight: 600; }
+  .photo { width: 330px; height: 330px; padding: 8px; border-radius: 40px; background: conic-gradient(from 210deg, #ffb6e1, #9ec5ff, #97f0ff, #d8b4fe, #ffb6e1); flex: none; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 32px; display: block; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="text">
+      <div class="chip">Stage de fin d'études de 6 mois, dès septembre 2027</div>
+      <h1>Hélèna Chevalier</h1>
+      <div class="roles">Product Owner<br>Business Analyst / AMOA<br>PMO / Chef de projet SI</div>
+      <div class="badges"><span class="badge">PSPO I</span><span class="badge">Élève-ingénieure ISI, UTT</span></div>
+    </div>
+    <div class="photo"><img src="../public/img/helena-chevalier.jpg" alt=""></div>
+  </div>
+</body>
+</html>

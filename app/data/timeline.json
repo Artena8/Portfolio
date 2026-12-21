@@ -1,0 +1,222 @@
+[
+  {
+    "id": "bac",
+    "kind": "formation",
+    "title": {
+      "fr": "Baccalauréat général, mention Bien",
+      "en": "French general baccalaureate, with honours (mention Bien)"
+    },
+    "period": {
+      "fr": "2022",
+      "en": "2022"
+    },
+    "description": {
+      "fr": "Spécialités mathématiques, physique-chimie et anglais (LLCER).",
+      "en": "Majors in mathematics, physics-chemistry and English (LLCER)."
+    }
+  },
+  {
+    "id": "but",
+    "kind": "formation",
+    "title": {
+      "fr": "BUT Informatique, parcours Réalisation d'applications",
+      "en": "BUT in Computer Science, application development track"
+    },
+    "organization": {
+      "fr": "IUT de Marne-la-Vallée, Université Gustave Eiffel",
+      "en": "IUT de Marne-la-Vallée, Gustave Eiffel University"
+    },
+    "period": {
+      "fr": "2022 – 2025",
+      "en": "2022 – 2025"
+    },
+    "distinction": {
+      "fr": "Major de promotion 3e année",
+      "en": "Top of the class in 3rd year"
+    },
+    "points": [
+      {
+        "fr": "Conduite de projets informatiques en équipe et méthodologies agiles (Scrum, Kanban)",
+        "en": "Leading IT projects in teams with agile methods (Scrum, Kanban)"
+      },
+      {
+        "fr": "Analyse des besoins, modélisation et conception (UML, architecture logicielle)",
+        "en": "Requirements analysis, modelling and design (UML, software architecture)"
+      },
+      {
+        "fr": "Conception et développement d'applications (POO, C#, Java, web)",
+        "en": "Application design and development (OOP, C#, Java, web)"
+      },
+      {
+        "fr": "Gestion et exploitation des bases de données (SQL, modélisation relationnelle)",
+        "en": "Database management and use (SQL, relational modelling)"
+      },
+      {
+        "fr": "Intégration, tests et optimisation des applications",
+        "en": "Application integration, testing and optimisation"
+      },
+      {
+        "fr": "Gestion de versions et collaboration (Git / GitHub)",
+        "en": "Version control and collaboration (Git / GitHub)"
+      }
+    ]
+  },
+  {
+    "id": "alternance-cnav",
+    "kind": "experience",
+    "title": {
+      "fr": "Alternante Développeuse",
+      "en": "Work-study developer"
+    },
+    "organization": {
+      "fr": "Caisse nationale d'assurance vieillesse (CNAV), Paris (hybride)",
+      "en": "French National Pension Fund (CNAV), Paris (hybrid)"
+    },
+    "period": {
+      "fr": "sept. 2023 – sept. 2025 (2 ans 1 mois)",
+      "en": "Sept. 2023 – Sept. 2025 (2 years 1 month)"
+    },
+    "points": [
+      {
+        "fr": "Développement et évolution d'applications internes en C# / ASP.NET",
+        "en": "Developing and evolving internal applications in C# / ASP.NET"
+      },
+      {
+        "fr": "Coordination entre équipes techniques et interlocuteurs fonctionnels lors des réunions de suivi",
+        "en": "Coordinating technical teams and business contacts in follow-up meetings"
+      },
+      {
+        "fr": "Contribution à la priorisation des évolutions et au maintien en conditions opérationnelles des applications",
+        "en": "Helping prioritise changes and keep applications running in production"
+      },
+      {
+        "fr": "Amélioration des performances dans des environnements contraints",
+        "en": "Improving performance in constrained environments"
+      },
+      {
+        "fr": "Conception d'outils internes avec Power Apps et automatisation de processus via Power Automate",
+        "en": "Building internal tools with Power Apps and automating processes with Power Automate"
+      }
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "C# / .NET 8",
+      "Excel",
+      "Mantis"
+    ],
+    "description": {
+      "fr": "Dans le cadre de mon alternance à la CNAV, j'ai cherché à répondre à une problématique centrale : « Comment une grande entreprise publique à caractère administratif détermine-t-elle la méthode de gestion de projet la plus adaptée à ses contraintes et à ses objectifs ? »",
+      "en": "During my work-study at the CNAV, I set out to answer a central question: \"How does a large public administrative organisation choose the project management method best suited to its constraints and goals?\""
+    }
+  },
+  {
+    "id": "utt",
+    "kind": "formation",
+    "title": {
+      "fr": "Diplôme d'ingénieur en Informatique et systèmes d'information (ISI)",
+      "en": "Engineering degree in Computer Science and Information Systems (ISI)"
+    },
+    "organization": {
+      "fr": "Université de Technologie de Troyes (UTT)",
+      "en": "University of Technology of Troyes (UTT)"
+    },
+    "period": {
+      "fr": "2025 – 2028",
+      "en": "2025 – 2028"
+    },
+    "description": {
+      "fr": "Participante à l'organisation de l'UTT Arena 2025 en logistique.",
+      "en": "Took part in organising the UTT Arena 2025, in logistics."
+    },
+    "points": [
+      {
+        "fr": "Recueil, formalisation et validation des besoins métier",
+        "en": "Gathering, formalising and validating business requirements"
+      },
+      {
+        "fr": "Management de projets informatiques : planification, gestion des risques, relation MOA / MOE, méthodes agiles",
+        "en": "IT project management: planning, risk management, business/IT relationship, agile methods"
+      },
+      {
+        "fr": "Diagnostic organisationnel et conduite du changement",
+        "en": "Organisational diagnosis and change management"
+      },
+      {
+        "fr": "Modélisation des organisations et des processus métier (UML, analyse des flux)",
+        "en": "Modelling organisations and business processes (UML, flow analysis)"
+      },
+      {
+        "fr": "Architecture et urbanisation des systèmes d'information",
+        "en": "Information systems architecture and enterprise architecture"
+      },
+      {
+        "fr": "Conception et évaluation d'interfaces homme-machine : ergonomie, prototypage",
+        "en": "Designing and evaluating user interfaces: ergonomics, prototyping"
+      }
+    ]
+  },
+  {
+    "id": "erasmus-zagreb",
+    "kind": "mobilite",
+    "title": {
+      "fr": "Mobilité Erasmus",
+      "en": "Erasmus exchange"
+    },
+    "organization": {
+      "fr": "Algebra Bernays University, Zagreb (Croatie)",
+      "en": "Algebra Bernays University, Zagreb (Croatia)"
+    },
+    "period": {
+      "fr": "février – juillet 2027",
+      "en": "February – July 2027"
+    },
+    "upcoming": true,
+    "description": {
+      "fr": "Applied Computer Engineering, Software Engineering (semestre 2).",
+      "en": "Applied Computer Engineering, Software Engineering (semester 2)."
+    },
+    "points": [
+      {
+        "fr": "Innovative project 2: Product or services development",
+        "en": "Innovative project 2: Product or services development"
+      },
+      {
+        "fr": "Advanced programming paradigms",
+        "en": "Advanced programming paradigms"
+      },
+      {
+        "fr": "Secure coding",
+        "en": "Secure coding"
+      },
+      {
+        "fr": "Intro to DevOps",
+        "en": "Intro to DevOps"
+      },
+      {
+        "fr": "Advanced information system interoperability",
+        "en": "Advanced information system interoperability"
+      },
+      {
+        "fr": "Computer vision fundamentals",
+        "en": "Computer vision fundamentals"
+      },
+      {
+        "fr": "Croatian Language and Culture",
+        "en": "Croatian Language and Culture"
+      }
+    ]
+  },
+  {
+    "id": "stage-2027",
+    "kind": "objectif",
+    "title": {
+      "fr": "Stage de fin d'études",
+      "en": "Final-year internship"
+    },
+    "period": {
+      "fr": "À partir de septembre 2027, 6 mois",
+      "en": "From September 2027, 6 months"
+    }
+  }
+]
