@@ -29,8 +29,12 @@ jobs:
 
       - run: bash scripts/check.sh
         env:
-          # Chrome préinstallé sur les runners Ubuntu (utilisé par le test navigateur)
+          # Chrome préinstallé sur les runners Ubuntu, utilisé par tous les outils :
+          # test navigateur et Lighthouse (CHROME_PATH), pa11y / puppeteer (PUPPETEER_EXECUTABLE_PATH).
+          # Sans ça, puppeteer cherche son propre Chrome téléchargé, absent selon les exécutions.
           CHROME_PATH: /usr/bin/google-chrome
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
+          PUPPETEER_SKIP_DOWNLOAD: "true"
 
       - name: Rapports Lighthouse
         if: always()
