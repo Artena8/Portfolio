@@ -5,6 +5,7 @@ import { ProjectCard } from "~/components/projects/ProjectCard";
 import { ScrollHint } from "~/components/ui/ScrollHint";
 import { getTop3, site } from "~/data";
 import type { ProfileId } from "~/data/types";
+import { useLocalized } from "~/i18n";
 import { PROFILES, withProfile } from "~/profile";
 import { ProfileSelector } from "./ProfileSelector";
 
@@ -20,6 +21,7 @@ type Props = {
  */
 export function Top3({ profile, onSelect }: Props) {
   const { t } = useTranslation();
+  const l = useLocalized();
   const [announce, setAnnounce] = useState("");
   const previous = useRef(profile);
 
@@ -30,16 +32,16 @@ export function Top3({ profile, onSelect }: Props) {
     setAnnounce(
       t("top3.announce", {
         profile: t(`profiles.${profile}`),
-        list: getTop3(profile).map((p) => p.title).join(", "),
+        list: getTop3(profile).map((p) => l(p.title)).join(", "),
       }),
     );
-  }, [profile, t]);
+  }, [profile, t, l]);
 
   return (
     <section id="top3" aria-labelledby="top3-title" className="py-16">
       <div className="page-container">
         {/* Titre-question centré, sélecteur juste dessous, puis « mes preuves » */}
-        <div className="mx-auto flex max-w-3xl flex-col items-center gap-5 text-center">
+        <div className="mx-auto flex max-w-4xl flex-col items-center gap-5 text-center">
           <h2 id="top3-title" className="font-display text-3xl font-bold text-plum-800 sm:text-4xl">
             {t("top3.title")}
           </h2>

@@ -2,7 +2,8 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router";
 import { ProjectVisual, formatProjectMeta } from "~/components/projects/ProjectCard";
 import { Arrow } from "~/components/ui/Arrow";
-import { getNeighbours, getProject, getSkill } from "~/data";
+import { ProjectMentions } from "~/components/ui/ProjectMentions";
+import { getNeighbours, getProject, getSkill, inFrench } from "~/data";
 import type { L } from "~/data/types";
 import { useLocalized } from "~/i18n";
 import { useProfileLink } from "~/profile";
@@ -13,7 +14,7 @@ export const meta: Route.MetaFunction = ({ params }) => {
   const project = getProject(params.slug);
   if (!project) return [{ title: "Projet introuvable | Hélèna Chevalier" }, { name: "robots", content: "noindex" }];
   return seo({
-    title: `${project.title} | Hélèna Chevalier`,
+    title: `${inFrench(project.title)} | Hélèna Chevalier`,
     description: project.summary.fr,
     path: `/projets/${project.slug}`,
     type: "article",
@@ -68,7 +69,7 @@ export default function Projet({ params }: Route.ComponentProps) {
         <ProjectVisual project={project} className="h-40 md:h-full md:min-h-40" />
         <div className="flex flex-col gap-3 md:col-span-2">
           <p className="text-sm text-ink-muted">{formatProjectMeta(project, t, l, { withDates: true })}</p>
-          <h1 className="font-display text-3xl font-bold text-plum-800 sm:text-4xl">{project.title}</h1>
+          <h1 className="font-display text-3xl font-bold text-plum-800 sm:text-4xl"><ProjectMentions text={l(project.title)} /></h1>
           <p className="text-lg leading-relaxed">{l(project.summary)}</p>
           {project.roles.length > 0 && (
             <ul className="flex flex-wrap gap-2">
@@ -182,7 +183,7 @@ export default function Projet({ params }: Route.ComponentProps) {
                 <Arrow direction="left" />
                 {t("project.previous")}
               </span>
-              <span className="font-display font-semibold text-plum-800">{previous.title}</span>
+              <span className="font-display font-semibold text-plum-800">{l(previous.title)}</span>
             </Link>
           ) : (
             <span />
@@ -193,7 +194,7 @@ export default function Projet({ params }: Route.ComponentProps) {
                 {t("project.next")}
                 <Arrow />
               </span>
-              <span className="font-display font-semibold text-plum-800">{next.title}</span>
+              <span className="font-display font-semibold text-plum-800">{l(next.title)}</span>
             </Link>
           )}
         </nav>

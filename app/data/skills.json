@@ -13,15 +13,27 @@
       {
         "id": "agilite",
         "label": {
-          "fr": "Méthodes agiles",
-          "en": "Agile methods"
+          "fr": "Méthodes agiles & Cycle en V",
+          "en": "Agile methods and V-model"
         },
         "short": {
-          "fr": "Méthodes agiles",
-          "en": "Agile methods"
+          "fr": "Méthodes agiles & Cycle en V",
+          "en": "Agile methods and V-model"
         },
-        "details": "Scrum",
+        "details": "Scrum, Kanban, XP",
         "level": 3
+      },
+      {
+        "id": "conduite-changement",
+        "label": {
+          "fr": "Diagnostic organisationnel et conduite du changement",
+          "en": "Organisational diagnosis and change management"
+        },
+        "short": {
+          "fr": "Conduite du changement",
+          "en": "Change management"
+        },
+        "level": 2
       },
       {
         "id": "recueil-besoin",
@@ -33,7 +45,10 @@
           "fr": "Recueil du besoin",
           "en": "Requirements"
         },
-        "details": "entretiens, user stories",
+        "details": {
+          "fr": "entretiens, user stories",
+          "en": "interviews, user stories"
+        },
         "level": 3
       },
       {
@@ -46,7 +61,10 @@
           "fr": "Cadrage et planification",
           "en": "Scoping and planning"
         },
-        "details": "Gantt, RACI, matrice des risques",
+        "details": {
+          "fr": "Gantt, RACI, matrice des risques",
+          "en": "Gantt, RACI, risk matrix"
+        },
         "level": 2
       },
       {
@@ -59,7 +77,10 @@
           "fr": "Recette et anomalies",
           "en": "Testing and defects"
         },
-        "details": "tests fonctionnels, **Jira**, Mantis",
+        "details": {
+          "fr": "tests fonctionnels, **Jira**, Mantis",
+          "en": "functional testing, **Jira**, Mantis"
+        },
         "level": 3
       },
       {
@@ -85,7 +106,10 @@
           "fr": "Outils de gestion de projet",
           "en": "PM tools"
         },
-        "details": "suite Atlassian (**Jira**, Confluence), Wrike, Monday, Asana",
+        "details": {
+          "fr": "suite Atlassian (**Jira**, Confluence), Wrike, Monday, Asana, Trello, MS Project",
+          "en": "Atlassian suite (**Jira**, Confluence), Wrike, Monday, Asana, Trello, MS Project"
+        },
         "level": 4
       }
     ]
@@ -364,7 +388,10 @@
           "fr": "Conception logicielle",
           "en": "Software design"
         },
-        "details": "POO, MVC",
+        "details": {
+          "fr": "POO, MVC",
+          "en": "OOP, MVC"
+        },
         "level": 3
       }
     ]
@@ -396,14 +423,14 @@
       {
         "id": "bureautique",
         "label": {
-          "fr": "Excel, PowerPoint",
-          "en": "Excel, PowerPoint"
+          "fr": "Excel, PowerPoint (Suite Office), Suite Google, Notion, Obsidian",
+          "en": "Excel, PowerPoint (Microsoft Office), Google Workspace, Notion, Obsidian"
         },
         "short": {
-          "fr": "Excel, PowerPoint",
-          "en": "Excel, PowerPoint"
+          "fr": "Excel, PowerPoint (Suite Office), Suite Google, Notion, Obsidian",
+          "en": "Excel, PowerPoint (Microsoft Office), Google Workspace, Notion, Obsidian"
         },
-        "level": 3
+        "level": 4
       },
       {
         "id": "ci-cd",
@@ -415,7 +442,7 @@
           "fr": "CI/CD et conteneurs",
           "en": "CI/CD and containers"
         },
-        "details": "GitHub Actions, Docker",
+        "details": "GitHub Actions, Docker, Zapier",
         "level": 2
       },
       {
@@ -430,6 +457,22 @@
         },
         "details": "Linux, Windows",
         "level": 2
+      },
+      {
+        "id": "ia-generative",
+        "label": {
+          "fr": "IA générative appliquée aux projets",
+          "en": "Generative AI for projects"
+        },
+        "short": {
+          "fr": "IA générative",
+          "en": "Generative AI"
+        },
+        "details": {
+          "fr": "rédaction, analyse, développement assisté",
+          "en": "writing, analysis, assisted development"
+        },
+        "level": 3
       }
     ]
   }

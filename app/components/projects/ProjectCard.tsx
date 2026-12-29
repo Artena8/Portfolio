@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import type { TFunction } from "i18next";
 import type { L, Project } from "~/data/types";
 import { Arrow } from "~/components/ui/Arrow";
+import { ProjectMentions } from "~/components/ui/ProjectMentions";
 import { useLocalized } from "~/i18n";
 
 type Props = {
@@ -18,13 +19,13 @@ type Props = {
 export function formatProjectMeta(
   project: Project,
   t: TFunction,
-  l: (text: L) => string,
+  l: (text: L | string) => string,
   { withDates }: { withDates: boolean },
 ) {
   return [
     t(`periods.${project.period}`),
     withDates && project.dates ? l(project.dates) : null,
-    project.course && project.course !== project.title ? t("project.course", { code: project.course }) : null,
+    project.course && project.course !== l(project.title) ? t("project.course", { code: project.course }) : null,
     project.team ? l(project.team) : null,
   ]
     .filter(Boolean)
@@ -36,7 +37,10 @@ export function ProjectVisual({ project, className = "h-28" }: { project: Projec
   const l = useLocalized();
   if (project.image) {
     return (
-      <div className={`flex items-center justify-center rounded-xl bg-white/80 p-3 ${className}`}>
+      <div
+        className={`flex items-center justify-center rounded-xl bg-white/80 p-3 ${className}`}
+        style={{ backgroundColor: project.image.background }}
+      >
         <img
           src={`${import.meta.env.BASE_URL}${project.image.src}`}
           alt={l(project.image.alt)}
@@ -50,7 +54,7 @@ export function ProjectVisual({ project, className = "h-28" }: { project: Projec
   return (
     <div aria-hidden="true" className={`holo-ring flex items-center justify-center rounded-xl ${className}`}>
       <span className="rounded-xl bg-plum-950 px-4 py-2 font-display text-2xl font-bold text-lavender-100">
-        {project.course ?? project.title.charAt(0)}
+        {project.course ?? l(project.title).charAt(0)}
       </span>
     </div>
   );
@@ -69,7 +73,7 @@ export function ProjectCard({ project, href, headingLevel = "h3", badge }: Props
       )}
       <p className="text-sm text-ink-muted">{formatProjectMeta(project, t, l, { withDates: false })}</p>
 
-      <Heading className="font-display text-xl font-semibold text-plum-800">{project.title}</Heading>
+      <Heading className="font-display text-xl font-semibold text-plum-800"><ProjectMentions text={l(project.title)} /></Heading>
 
       <p className="text-ink-muted">{l(project.summary)}</p>
 
@@ -85,7 +89,7 @@ export function ProjectCard({ project, href, headingLevel = "h3", badge }: Props
 
       <Link to={href} className="mt-auto pt-2 font-semibold text-plum-600 underline-offset-4 hover:underline">
         {t("project.readCase")}
-        <span className="sr-only"> : {project.title}</span>
+        <span className="sr-only"> : {l(project.title)}</span>
         <Arrow />
       </Link>
     </article>

@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "analyse-rigueur",
+    "title": {
+      "fr": "Rigoureuse",
+      "en": "Rigorous"
+    },
+    "proof": {
+      "fr": "J'ai audité les données d'un outil interne après plusieurs versions → mes recommandations ont été suivies.",
+      "en": "I audited the data of an internal tool after several versions → My recommendations were followed."
+    }
+  },
+  {
+    "id": "organisation",
+    "title": {
+      "fr": "Organisée",
+      "en": "Organised"
+    },
+    "proof": {
+      "fr": "Sur ChillZone, j'ai ajusté les tickets et la charge à chaque sprint → 197 tickets terminés sur 200.",
+      "en": "On ChillZone, I adjusted tickets and workload at every sprint → 197 of 200 tickets completed."
+    }
+  },
+  {
+    "id": "autonomie",
+    "title": {
+      "fr": "Autonome",
+      "en": "Self-reliant"
+    },
+    "proof": {
+      "fr": "J'ai créé Oolyo seule, du besoin au déploiement → un site de recettes en ligne, avec de vrais comptes utilisateurs.",
+      "en": "I created Oolyo on my own, from requirements to deployment → a live recipe website with real user accounts."
+    }
+  }
+]

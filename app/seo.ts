@@ -34,7 +34,7 @@ export function seo({ title, description, path, noindex, type = "website" }: Seo
     { property: "og:image", content: OG_IMAGE },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "630" },
-    { property: "og:image:alt", content: `${site.name}, stage de fin d'études Product Owner, Business Analyst / AMOA, PMO` },
+    { property: "og:image:alt", content: `${site.name}, stage de fin d'études Product Owner, AMOA / Conduite du changement, PMO` },
     { name: "twitter:card", content: "summary_large_image" },
   ];
 }
@@ -51,7 +51,7 @@ export function personJsonLd() {
       email: `mailto:${site.email}`,
       jobTitle: "Étudiante ingénieure en informatique et systèmes d'information",
       description:
-        "Recherche un stage de fin d'études de 6 mois à partir de septembre 2027 : Product Owner, Business Analyst / AMOA, PMO / Chef de projet SI.",
+        "Recherche un stage de fin d'études de 6 mois à partir de septembre 2027 : Product Owner, AMOA / Conduite du changement, PMO / Chef de projet SI.",
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "IUT de Marne-la-Vallée, Université Gustave Eiffel" },
         { "@type": "CollegeOrUniversity", name: "Université de Technologie de Troyes (UTT)" },
@@ -60,7 +60,7 @@ export function personJsonLd() {
         { "@type": "EducationalOccupationalCredential", name: "Professional Scrum Product Owner I (PSPO I)", recognizedBy: { "@type": "Organization", name: "Scrum.org" } },
         { "@type": "EducationalOccupationalCredential", name: "Linguaskill Business : anglais C2 en compréhension orale et écrite", recognizedBy: { "@type": "Organization", name: "Cambridge English" } },
       ],
-      knowsAbout: ["Product Owner", "Business analysis", "AMOA", "PMO", "Scrum", "Recueil des besoins", "Modélisation UML", "Gestion de projet SI"],
+      knowsAbout: ["Product Owner", "Business analysis", "AMOA", "Conduite du changement", "PMO", "Scrum", "Recueil des besoins", "Modélisation UML", "Gestion de projet SI"],
       sameAs: [site.links.linkedin, site.links.github],
     },
   };

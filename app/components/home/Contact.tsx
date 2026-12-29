@@ -17,7 +17,7 @@ export function Contact({ profile }: Props) {
   ] as const;
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="py-12">
+    <section id="contact" aria-labelledby="contact-title" className="pt-4 pb-12">
       <div className="page-container">
         <div className="holo-ring mx-auto max-w-4xl rounded-3xl p-0.5">
           <div className="on-dark flex flex-col items-center gap-6 rounded-[calc(1.5rem-2px)] bg-plum-950 px-6 py-10 text-center text-white sm:px-12">

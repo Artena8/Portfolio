@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { certifications } from "~/data";
 import { useLocalized } from "~/i18n";
 import { CertIcon } from "./CertBadge";
+import { SoftSkills } from "./SoftSkills";
 
 /** « 2026-05 » → « mai 2026 » ; « 2025 » → « 2025 ». */
 function formatDate(date: string, lang: string) {
@@ -10,14 +11,15 @@ function formatDate(date: string, lang: string) {
   return new Intl.DateTimeFormat(lang, { month: "long", year: "numeric", timeZone: "UTC" }).format(Date.UTC(year, month - 1, 1));
 }
 
-/** Section courte : organisme, date, lien de vérification s'il existe. */
+/** Qualités avec leur preuve, puis certifications (organisme, date, lien de vérification s'il existe). */
 export function Certifications() {
   const { t, i18n } = useTranslation();
   const l = useLocalized();
 
   return (
-    <section id="certifications" aria-labelledby="certifications-title" className="py-12">
+    <section id="certifications" aria-labelledby="certifications-title" className="pt-12 pb-4">
       <div className="page-container">
+        <SoftSkills />
         <h2 id="certifications-title" className="font-display text-3xl font-bold text-plum-800 sm:text-4xl">
           {t("certs.title")}
         </h2>

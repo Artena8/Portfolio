@@ -12,14 +12,14 @@ export const meta: Route.MetaFunction = () => [
   ...seo({
     title: "Hélèna Chevalier",
     description:
-      "Portfolio d'Hélèna Chevalier, étudiante ingénieure ISI à l'UTT, certifiée PSPO I : stage de fin d'études de 6 mois dès septembre 2027 en Product Owner, Business Analyst / AMOA ou PMO.",
+      "Portfolio d'Hélèna Chevalier, étudiante ingénieure ISI à l'UTT, certifiée PSPO I : stage de fin d'études de 6 mois dès septembre 2027 en conduite du changement, Product Owner, AMOA ou PMO.",
     path: "/",
     type: "profile",
   }),
   personJsonLd(),
 ];
 
-// Accueil : Hero, Top 3, Parcours, Compétences, Certifications, Contact.
+// Accueil : Hero, Top 3, Parcours, Compétences, Certifications et qualités, Contact.
 export default function Home() {
   const { profile, explicit, select } = useProfile();
 

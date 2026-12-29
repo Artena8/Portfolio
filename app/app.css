@@ -79,6 +79,133 @@ body::before {
   background: conic-gradient(from 210deg, #ffb6e1, #9ec5ff, #97f0ff, #d8b4fe, #ffb6e1);
 }
 
+/* Cases à cocher et radios des filtres : vrais inputs, bordure violette, fond irisé + coche une fois cochés */
+@utility choice {
+  appearance: none;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--color-plum-600);
+  border-radius: 0.375rem;
+  background: white center / 100% 100% no-repeat;
+  cursor: inherit;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+
+  &[type="radio"] {
+    border-radius: 50%;
+  }
+  &:hover:not(:disabled) {
+    box-shadow: 0 0 0 3px var(--color-lavender-200);
+  }
+  &:checked {
+    border-color: var(--color-plum-800);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%232a1250' stroke-width='2.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 8.5 3 3 6-7'/%3E%3C/svg%3E"),
+      conic-gradient(from 210deg, #ffb6e1, #9ec5ff, #97f0ff, #d8b4fe, #ffb6e1);
+  }
+  &[type="radio"]:checked {
+    background-image:
+      radial-gradient(circle, var(--color-plum-950) 32%, transparent 36%),
+      conic-gradient(from 210deg, #ffb6e1, #9ec5ff, #97f0ff, #d8b4fe, #ffb6e1);
+  }
+  &:disabled {
+    border-color: var(--color-lavender-200);
+    background-color: var(--color-lavender-50);
+  }
+  /* Contraste élevé (Windows) : retour aux contrôles du système */
+  @media (forced-colors: active) {
+    appearance: auto;
+  }
+}
+
+/* Liste déroulante du tri. La liste ouverte suit le style du site dans les navigateurs récents
+   (appearance: base-select) ; ailleurs, elle garde l'apparence du système. */
+.select {
+  appearance: none;
+  min-height: 2.75rem;
+  padding: 0 2.5rem 0 0.875rem;
+  border: 2px solid var(--color-plum-600);
+  border-radius: 0.75rem;
+  background-color: white;
+  color: var(--color-plum-800);
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+.select:hover {
+  box-shadow: 0 0 0 3px var(--color-lavender-200);
+}
+
+/* Flèche : image de fond seulement là où ::picker-icon n'existe pas */
+@supports not (appearance: base-select) {
+  .select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235b2bb5' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+    background-repeat: no-repeat;
+  }
+}
+
+@supports (appearance: base-select) {
+  .select,
+  .select::picker(select) {
+    appearance: base-select;
+  }
+
+  .select {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding-right: 0.75rem;
+  }
+
+  .select::picker-icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235b2bb5' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E");
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .select::picker(select) {
+    margin-top: 0.375rem;
+    padding: 0.375rem;
+    border: 1px solid var(--color-lavender-200);
+    border-radius: 0.75rem;
+    background: white;
+    box-shadow: 0 8px 32px rgb(42 18 80 / 0.18);
+  }
+
+  .select option {
+    min-height: 2.5rem;
+    padding: 0 0.75rem;
+    border-radius: 0.5rem;
+    color: var(--color-ink);
+    font-weight: 400;
+  }
+
+  .select option:hover,
+  .select option:focus-visible {
+    background: var(--color-lavender-100);
+    color: var(--color-plum-800);
+  }
+
+  .select option:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .select option:checked {
+    background: var(--color-plum-800);
+    color: white;
+    font-weight: 600;
+  }
+
+  .select option::checkmark {
+    display: none;
+  }
+}
+
 :focus-visible {
   outline: 3px solid var(--color-plum-600);
   outline-offset: 3px;

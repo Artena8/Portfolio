@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ScrollHint } from "~/components/ui/ScrollHint";
-import { skills, softSkills } from "~/data";
+import { skills } from "~/data";
 import type { Level, Skill, SkillBlock } from "~/data/types";
 import { useLocalized } from "~/i18n";
 
@@ -49,7 +49,7 @@ function SkillRow({ skill }: { skill: Skill }) {
         {skill.details && (
           <span className="text-ink-muted">
             {" "}
-            (<Details text={skill.details} />)
+            (<Details text={l(skill.details)} />)
           </span>
         )}
       </span>
@@ -77,7 +77,6 @@ function Block({ block }: { block: SkillBlock }) {
 
 export function Skills() {
   const { t } = useTranslation();
-  const l = useLocalized();
 
   return (
     <section id="competences" aria-labelledby="competences-title" className="py-12">
@@ -107,21 +106,6 @@ export function Skills() {
             <Block key={b.id} block={b} />
           ))}
         </div>
-
-        {/* Soft skills : affichées seulement quand chaque qualité a sa preuve */}
-        {softSkills.length > 0 && (
-          <div className="mt-10">
-            <h3 className="font-display text-xl font-semibold text-plum-800">{t("skills.softTitle")}</h3>
-            <ul className="mt-4 grid gap-3 md:grid-cols-2">
-              {softSkills.map((s) => (
-                <li key={s.id} className="glass rounded-2xl p-4 text-sm">
-                  <p className="font-display font-semibold text-plum-800">{l(s.title)}</p>
-                  <p className="mt-1 text-ink-muted">{l(s.proof)}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
 
         <ScrollHint href="#certifications" />
       </div>

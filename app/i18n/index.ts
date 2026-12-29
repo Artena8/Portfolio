@@ -64,9 +64,9 @@ export function setLanguage(lang: Lang) {
   void i18n.changeLanguage(lang);
 }
 
-/** Renvoie la traduction d'un texte de contenu `{ fr, en? }` dans la langue active. */
+/** Renvoie la traduction d'un texte de contenu `{ fr, en? }` dans la langue active (un texte simple est renvoyé tel quel). */
 export function useLocalized() {
   const { i18n: inst } = useTranslation();
   const lang = inst.language as Lang;
-  return (text: L) => (lang === "en" && text.en ? text.en : text.fr);
+  return (text: L | string) => (typeof text === "string" ? text : lang === "en" && text.en ? text.en : text.fr);
 }

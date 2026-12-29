@@ -65,8 +65,8 @@
     "id": "alternance-cnav",
     "kind": "experience",
     "title": {
-      "fr": "Alternante Développeuse",
-      "en": "Work-study developer"
+      "fr": "Alternante développeuse, puis référente MOE",
+      "en": "Work-study developer, then IT-side point of contact (MOE)"
     },
     "organization": {
       "fr": "Caisse nationale d'assurance vieillesse (CNAV), Paris (hybride)",
@@ -77,6 +77,10 @@
       "en": "Sept. 2023 – Sept. 2025 (2 years 1 month)"
     },
     "points": [
+      {
+        "fr": "Centralisation des candidatures de stage dans une application Power Apps, à la place de fichiers Word reçus par mail",
+        "en": "Centralising internship applications in a Power Apps application, replacing Word files received by email"
+      },
       {
         "fr": "Développement et évolution d'applications internes en C# / ASP.NET",
         "en": "Developing and evolving internal applications in C# / ASP.NET"
@@ -94,8 +98,8 @@
         "en": "Improving performance in constrained environments"
       },
       {
-        "fr": "Conception d'outils internes avec Power Apps et automatisation de processus via Power Automate",
-        "en": "Building internal tools with Power Apps and automating processes with Power Automate"
+        "fr": "Automatisation de processus via Power Automate",
+        "en": "Automating processes with Power Automate"
       }
     ],
     "tools": [
@@ -106,8 +110,8 @@
       "Mantis"
     ],
     "description": {
-      "fr": "Dans le cadre de mon alternance à la CNAV, j'ai cherché à répondre à une problématique centrale : « Comment une grande entreprise publique à caractère administratif détermine-t-elle la méthode de gestion de projet la plus adaptée à ses contraintes et à ses objectifs ? »",
-      "en": "During my work-study at the CNAV, I set out to answer a central question: \"How does a large public administrative organisation choose the project management method best suited to its constraints and goals?\""
+      "fr": "J'ai commencé par développer des applications internes, puis j'ai fait le lien entre l'équipe technique et les directions métier.",
+      "en": "I started by developing internal applications, then acted as the link between the technical team and the business departments."
     }
   },
   {

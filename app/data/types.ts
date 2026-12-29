@@ -14,8 +14,8 @@ export type ProjectType = "academique" | "alternance" | "perso";
 
 export type Project = {
   slug: string;
-  /** Nom propre, non traduit */
-  title: string;
+  /** Nom propre non traduit (texte simple) ou titre bilingue */
+  title: string | L;
   period: Period;
   /** Dates précises si connues (« sept.–déc. 2023 ») */
   dates?: L;
@@ -43,7 +43,8 @@ export type Project = {
     /** Ce que le projet démontre pour un recruteur */
     highlights?: L[];
   };
-  image?: { src: string; alt: L };
+  /** `background` : couleur dominante du logo (ou sa version claire si le logo s'y perdrait) */
+  image?: { src: string; background?: string; alt: L };
   links?: { repo?: string; demo?: string };
   collaborators?: { name: string; url?: string }[];
   /** false = fiche incomplète, exclue du site */
@@ -69,7 +70,7 @@ export type Skill = {
   /** Libellé court, sur une ligne (filtres de /projets) */
   short?: L;
   /** Technos voisines regroupées, affichées entre parenthèses (**texte** = gras) */
-  details?: string;
+  details?: string | L;
   /** Un seul niveau par ligne (1 à 4). Absent = niveau pas encore fourni par Hélèna : pas d'étoiles. */
   level?: Level;
 };

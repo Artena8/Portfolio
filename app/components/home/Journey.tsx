@@ -8,7 +8,7 @@ import type { TimelineEntry, TimelineKind } from "~/data/types";
 import { useLocalized } from "~/i18n";
 
 /** Au-delà de cette longueur, la description passe dans le bloc dépliable. */
-const SHORT_TEXT = 80;
+const SHORT_TEXT = 140;
 
 function KindIcon({ kind }: { kind: TimelineKind }) {
   return (

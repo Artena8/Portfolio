@@ -4,13 +4,16 @@ import siteJson from "./site.json";
 import skillsJson from "./skills.json";
 import softSkillsJson from "./softskills.json";
 import timelineJson from "./timeline.json";
-import type { Certification, Period, Project, ProfileId, Site, SkillBlock, SoftSkill, TimelineEntry } from "./types";
+import type { Certification, L, Period, Project, ProfileId, Site, SkillBlock, SoftSkill, TimelineEntry } from "./types";
 
 export const site = siteJson as Site;
 export const timeline = timelineJson as TimelineEntry[];
 export const skills = skillsJson as SkillBlock[];
 export const softSkills = softSkillsJson as SoftSkill[];
 export const certifications = certificationsJson as Certification[];
+
+/** Version française d'un texte simple ou bilingue (SEO, comparaisons). */
+export const inFrench = (text: string | L) => (typeof text === "string" ? text : text.fr);
 
 /** Année de référence d'une période (pour trier du plus récent au plus ancien). */
 const PERIOD_YEAR: Record<Exclude<Period, "perso">, number> = {

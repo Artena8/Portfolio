@@ -7,3 +7,6 @@ node_modules/
 .DS_Store
 .lighthouseci/
 CLAUDE.md
+
+# Preuves et rapports personnels : jamais publiés
+docs-prives/

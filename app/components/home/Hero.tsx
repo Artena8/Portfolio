@@ -40,7 +40,8 @@ export function Hero({ profile, explicit }: Props) {
             {site.name}
           </h1>
 
-          <p className="min-h-[2lh] font-display text-2xl font-semibold text-lavender-300 uppercase sm:min-h-[1lh] sm:text-3xl">
+          {/* Hauteur réservée au métier le plus long (2 lignes) : la page ne saute pas pendant la frappe */}
+          <p className="min-h-[2lh] font-display text-2xl font-semibold text-lavender-300 uppercase sm:text-3xl xl:min-h-[1lh] xl:[:lang(en)_&]:min-h-[2lh]">
             <span className="sr-only">{t("hero.rolesLabel")} </span>
             <RoleTyper roles={roles} fixed={explicit ? t(`profiles.${profile}`) : null} />
           </p>

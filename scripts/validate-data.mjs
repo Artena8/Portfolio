@@ -53,8 +53,8 @@ for (const pr of projects) {
   if (pr.image && !existsSync(`public/${pr.image.src}`)) errors.push(`projects.${pr.slug} : image public/${pr.image.src} introuvable`);
 }
 
-// Retirés volontairement : ne jamais les réintroduire (Power BI et NoSQL réintégrés le 21/12/2026)
-const RETIRES = /MS Project|Illustrator|SVGator|Clip Studio|Kanban|MongoDB/i;
+// Retirés volontairement : ne jamais les réintroduire (Power BI et NoSQL réintégrés le 21/12/2026, Kanban et MS Project le 29/12/2026)
+const RETIRES = /Illustrator|SVGator|Clip Studio|MongoDB/i;
 if (RETIRES.test(JSON.stringify(skills))) errors.push("skills : compétence retirée volontairement réintroduite");
 // Soft skills : aucune qualité sans preuve, pas de « Pédagogue »
 for (const s of softSkills) {

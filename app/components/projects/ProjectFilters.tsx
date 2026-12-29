@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import type { ProfileId } from "~/data/types";
 import { useLocalized } from "~/i18n";
 import { PROFILES } from "~/profile";
-import { FRAMES, SKILL_GROUPS, TOOLS, activeCount, countFor, type FilterState, type Section } from "./filters";
+import { FRAMES, SKILL_GROUPS, activeCount, countFor, type FilterState, type Section } from "./filters";
 
 type Props = {
   state: FilterState;
@@ -18,10 +18,14 @@ function CheckRow({ label, count, checked, onChange }: { label: string; count: n
   return (
     <label
       className={`flex min-h-11 items-center gap-2.5 rounded-lg px-2 text-sm ${
-        disabled ? "cursor-not-allowed text-ink-muted/60" : "cursor-pointer text-ink hover:bg-lavender-100"
+        disabled
+          ? "cursor-not-allowed text-ink-muted/60"
+          : checked
+            ? "cursor-pointer bg-lavender-100 font-semibold text-plum-800"
+            : "cursor-pointer text-ink hover:bg-lavender-100"
       }`}
     >
-      <input type="checkbox" checked={checked} disabled={disabled} onChange={onChange} className="size-4 shrink-0 accent-plum-800" />
+      <input type="checkbox" checked={checked} disabled={disabled} onChange={onChange} className="choice" />
       <span className="min-w-0 flex-1 truncate" title={label}>
         {label}
       </span>
@@ -62,8 +66,6 @@ export function ProjectFilters({ state, onProfile, onToggle, onClear }: Props) {
   const { t } = useTranslation();
   const l = useLocalized();
   const [queries, setQueries] = useState({ business: "", technical: "" });
-  const [toolQuery, setToolQuery] = useState("");
-  const visibleTools = TOOLS.filter((tool) => tool.toLowerCase().includes(toolQuery.trim().toLowerCase()));
   const n = activeCount(state);
 
   /** Groupes d'une catégorie (métier ou technique), filtrés par la recherche de cette catégorie. */
@@ -144,7 +146,7 @@ export function ProjectFilters({ state, onProfile, onToggle, onClear }: Props) {
                 checked ? "bg-lavender-100 font-semibold text-plum-800" : "text-ink hover:bg-lavender-100"
               }`}
             >
-              <input type="radio" name="profil" checked={checked} onChange={() => onProfile(p)} className="size-4 shrink-0 accent-plum-800" />
+              <input type="radio" name="profil" checked={checked} onChange={() => onProfile(p)} className="choice" />
               {p ? t(`profiles.${p}`) : t("projects.allProfiles")}
             </label>
           );
@@ -154,30 +156,6 @@ export function ProjectFilters({ state, onProfile, onToggle, onClear }: Props) {
       {/* Deux catégories séparées : compétences métier (ouverte), compétences techniques (repliée) */}
       {skillSection(false)}
       {skillSection(true)}
-
-      <Collapsible title={t("projects.filters.tools")} active={state.tools.length} defaultOpen={false}>
-        <label className="sr-only" htmlFor="filtre-outil">
-          {t("projects.filters.searchTools")}
-        </label>
-        <input
-          id="filtre-outil"
-          type="search"
-          value={toolQuery}
-          onChange={(e) => setToolQuery(e.target.value)}
-          placeholder={t("projects.filters.searchTools")}
-          className="mb-1 min-h-11 w-full rounded-lg border border-lavender-200 bg-white px-3 text-sm text-ink placeholder:text-ink-muted"
-        />
-        {visibleTools.length === 0 && <p className="px-2 py-2 text-sm text-ink-muted">{t("projects.filters.noToolMatch")}</p>}
-        {visibleTools.map((tool) => (
-          <CheckRow
-            key={tool}
-            label={tool}
-            count={countFor(state, "outil", tool)}
-            checked={state.tools.includes(tool)}
-            onChange={() => onToggle("outil", tool)}
-          />
-        ))}
-      </Collapsible>
 
       <Collapsible title={t("projects.filters.frame")} active={state.frames.length} defaultOpen>
         {FRAMES.map((f) => (

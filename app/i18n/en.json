@@ -16,7 +16,7 @@
   },
   "profiles": {
     "po": "Product Owner",
-    "ba": "Business Analyst",
+    "ba": "Business Consultant / Change Management",
     "pmo": "PMO / IT Project Manager"
   },
   "periods": {
@@ -31,7 +31,7 @@
   "hero": {
     "availability": "6-month final-year internship from September 2027",
     "rolesLabel": "Target roles:",
-    "tagline": "An engineering student in <b>Computer Science & Information Systems</b> at <b>UTT</b>, I am building a hybrid profile at the crossroads of technology, product and business needs. I aim to grow into a <b>Product Owner / business-side project owner</b> role where I can help design useful, high-performing digital products.",
+    "tagline": "An engineering student in <b>Computer Science & Information Systems</b> at <b>UTT</b>, I help teams adopt tools that genuinely support their work. I start from how they work, I look for what is blocking within the organisation, and my technical background tells me what is feasible. I am looking for an internship in <b>change management</b> or <b>Product Ownership</b>.",
     "badgesLabel": "Certifications",
     "cv": "My resume",
     "cvDetail": "{{profile}}, PDF",
@@ -74,10 +74,10 @@
       "4": "Mastered"
     },
     "levelSr": "Level {{level}} of 4: {{label}}",
-    "softTitle": "Soft skills, with evidence"
+    "softTitle": "People say I am…"
   },
   "certs": {
-    "title": "Certifications",
+    "title": "My certifications",
     "verify": "Verify the certification"
   },
   "contact": {
@@ -106,7 +106,6 @@
       "title": "Filters",
       "clear": "Clear all ({{count}})",
       "profile": "You are hiring for",
-      "tools": "Tools",
       "frame": "Setting",
       "search": "Search a skill",
       "noMatch": "No skill found",
@@ -115,8 +114,6 @@
       "show_other": "Show {{count}} projects",
       "active": "Active filters",
       "remove": "Remove filter {{label}}",
-      "searchTools": "Search a tool",
-      "noToolMatch": "No tool found",
       "skillsBusiness": "Business skills",
       "skillsTechnical": "Technical skills"
     }

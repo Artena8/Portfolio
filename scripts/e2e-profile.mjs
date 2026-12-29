@@ -62,12 +62,12 @@ check("Hero : flèche « Continuer » vers les projets", s.continueHref === "Con
 check("Nav : logo de l'onglet", s.headerLogo?.endsWith("img/logo-hc-96.png"), s.headerLogo);
 check("Top 3 : titre-question centré", s.top3Title === "Vous recrutez pour un poste de…" && s.top3TitleCentered === "center", `${s.top3Title} (${s.top3TitleCentered})`);
 check("Hero : contact + LinkedIn + GitHub", ["Me contacter", "LinkedIn", "GitHub"].every((x) => s.heroLinks.includes(x)), s.heroLinks.join(", "));
-check("?profil=ba : bouton BA actif", s.pressed.join() === "Business Analyst / AMOA", s.pressed.join());
-check("?profil=ba : Top 3 BA affiché seul", s.visiblePanel.length === 1 && s.visiblePanel[0].includes("Business Analyst"), s.visiblePanel.join(" | "));
-check("?profil=ba : la frappe s'arrête sur BA", s.typed === "Business Analyst / AMOA", s.typed);
+check("?profil=ba : bouton BA actif", s.pressed.join() === "AMOA / Conduite du changement", s.pressed.join());
+check("?profil=ba : Top 3 BA affiché seul", s.visiblePanel.length === 1 && s.visiblePanel[0].includes("AMOA / Conduite du changement"), s.visiblePanel.join(" | "));
+check("?profil=ba : la frappe s'arrête sur BA", s.typed === "AMOA / Conduite du changement", s.typed);
 await sleep(2500);
 s = await state(page);
-check("?profil=ba : toujours BA 2,5 s plus tard", s.typed === "Business Analyst / AMOA", s.typed);
+check("?profil=ba : toujours BA 2,5 s plus tard", s.typed === "AMOA / Conduite du changement", s.typed);
 check("lien Projets de la nav : « Tous les profils » (sans ?profil)", s.projetsHref?.endsWith("/projets"), s.projetsHref);
 check("carte du Top 3 garde le profil", s.cardHref?.includes("?profil=ba"), s.cardHref);
 
@@ -123,7 +123,7 @@ const journey = await calm.evaluate(() => {
     heroHasCv: [...(document.querySelector("#hero-title")?.closest("section")?.querySelectorAll("a[download]") ?? [])].length > 0,
     missionsInHtml: document.querySelector("#parcours")?.textContent.includes("C# / ASP.NET"),
     title: document.querySelector("#parcours-title")?.textContent,
-    stageHasProfiles: items.at(-1)?.textContent.includes("Business Analyst"),
+    stageHasProfiles: items.at(-1)?.textContent.includes("AMOA"),
     dashesOrDots: /[—·]/.test(page),
   };
 });
@@ -174,7 +174,7 @@ const sk = await calm.evaluate(() => {
     starsHidden: [...(section?.querySelectorAll("[aria-hidden='true'] svg") ?? [])].length >= 4,
     srLevel: [...(section?.querySelectorAll(".sr-only") ?? [])].map((s) => s.textContent).find((x) => x.startsWith("Niveau")),
     openBadges: /open ?badge/i.test(document.body.innerText) || Boolean(section?.querySelector("a[href*='openbadgepassport']")),
-    softSkillsShown: section?.textContent.includes("Qualités"),
+    softSkills: [...(document.querySelectorAll("#certifications ul[aria-labelledby='qualites-title'] li"))].map((li) => [...li.querySelectorAll("p")].map((p) => p.textContent.trim())),
     jiraBold: [...(section?.querySelectorAll("strong") ?? [])].filter((s) => s.textContent === "Jira").length,
     added: ["Wrike", "Asana", "Bases NoSQL", "Power BI", "GreenFrame", "POO, MVC"].filter((w) => !section?.textContent.includes(w)),
     journeyNext: document.querySelector("#parcours a[href='#competences']")?.textContent.trim(),
@@ -188,7 +188,7 @@ check("Compétences : compact, tient dans un écran 1440 × 900", sk.sectionHeig
 check("Compétences : aucune preuve affichée", !sk.hasProof);
 check("Compétences : étoiles décoratives + niveau en texte", sk.starsHidden && sk.srLevel?.startsWith("Niveau 3 sur 4 : Confirmée"), sk.srLevel);
 check("Compétences : aucune mention d'Open Badges", !sk.openBadges);
-check("Compétences : soft skills masquées sans preuves", !sk.softSkillsShown);
+check("Certifications : 3 qualités dans l'ordre, chacune avec sa preuve", sk.softSkills.map((q) => q[0]).join("|") === "Rigoureuse|Organisée|Autonome" && sk.softSkills.every((q) => q[1]?.length > 0), sk.softSkills.map((q) => q[0]).join(" | "));
 check("Compétences : Jira en gras", sk.jiraBold >= 2, `${sk.jiraBold} occurrences`);
 check("Compétences : ajouts présents (Wrike, Asana, NoSQL, Power BI, GreenFrame, POO/MVC)", sk.added.length === 0, sk.added.join(", "));
 check("Parcours : flèche « Continuer » vers les Compétences", sk.journeyNext === "Continuer", sk.journeyNext);
@@ -214,13 +214,15 @@ const certs = await calm.evaluate(() => {
     titles: [...(section?.querySelectorAll("h3") ?? [])].map((h) => h.textContent),
     text: section?.textContent ?? "",
     // Liens externes seulement (la flèche « Continuer » est une ancre interne)
-    links: section?.querySelectorAll("a:not([href^='#'])").length ?? -1,
+    links: [...(section?.querySelectorAll("ul:not([aria-labelledby='qualites-title']) a:not([href^='#'])") ?? [])].map((a) => a.href),
+    oolyo: section?.querySelector("ul[aria-labelledby='qualites-title'] a")?.getAttribute("href"),
     skillsNext: document.querySelector("#competences a[href='#certifications']")?.textContent.trim(),
   };
 });
 check("Certifications : PSPO I, Linguaskill, PIX dans l'ordre", certs.titles.length === 3 && certs.titles[0].includes("PSPO I") && certs.titles[1].includes("Linguaskill") && certs.titles[2].startsWith("PIX"), certs.titles.join(" | "));
-check("Certifications : organisme + date", certs.text.includes("Scrum.org, mai 2026") && certs.text.includes("Cambridge English, janvier 2026") && certs.text.includes("PIX, 2025"));
-check("Certifications : pas de lien de vérification tant qu'il manque", certs.links === 0, String(certs.links));
+check("Certifications : organisme + date", certs.text.includes("Scrum.org, juin 2026") && certs.text.includes("Cambridge English, janvier 2026") && certs.text.includes("PIX, 2025"));
+check("Certifications : seul le lien de vérification PSPO I est affiché", certs.links.length === 1 && certs.links[0] === "https://scrum.org/certificates/1327506", certs.links.join(" "));
+check("Qualités : « Oolyo » mène au site", certs.oolyo === "https://oolyo.fr", certs.oolyo);
 check("Compétences : flèche « Continuer » vers les Certifications", certs.skillsNext === "Continuer", certs.skillsNext);
 
 // 9. Contact (profil pmo sur la page « calm »)
@@ -241,7 +243,7 @@ check("Contact : e-mail, LinkedIn, GitHub, sans formulaire", contact.mail?.start
 check("Contact : CV du profil choisi (pmo)", contact.cv.length === 1 && contact.cv[0].endsWith("cv/cv-pmo.pdf"), contact.cv.join(", "));
 check("Certifications : pas de flèche « Continuer »", !contact.certsNext);
 
-// 10. Page « Mes projets » : filtres dans l'URL (?profil=&competence=&outil=&cadre=&tri=)
+// 10. Page « Mes projets » : filtres dans l'URL (?profil=&competence=&cadre=&tri=)
 const list = await newPage("reduce");
 const listState = () =>
   list.evaluate(() => ({
@@ -256,15 +258,16 @@ const listState = () =>
   }));
 await list.goto(`${ORIGIN}/projets`, { waitUntil: "networkidle0" });
 let ls = await listState();
-check("Projets : tous affichés sans filtre", ls.cards.length === 14 && ls.count === "14 / 14 projets" && !ls.clear && ls.radio === "Tous les profils", `${ls.cards.length} (${ls.count}), radio ${ls.radio}`);
+check("Projets : tous affichés sans filtre", ls.cards.length === 10 && ls.count === "10 / 10 projets" && !ls.clear && ls.radio === "Tous les profils", `${ls.cards.length} (${ls.count}), radio ${ls.radio}`);
 await list.goto(`${ORIGIN}/projets?profil=ba`, { waitUntil: "networkidle0" });
 ls = await listState();
-check("Projets : ?profil=ba coche la radio BA et filtre", ls.cards.length === 4 && ls.radio === "Business Analyst / AMOA" && ls.count === "4 / 14 projets", `${ls.cards.length} / ${ls.radio}`);
-check("Projets : « Tout effacer (1) » et pastille retirable", ls.clear === "Tout effacer (1)" && ls.pills.join() === "Business Analyst / AMOA", `${ls.clear} / ${ls.pills.join()}`);
+check("Projets : ?profil=ba coche la radio BA et filtre", ls.cards.length === 5 && ls.radio === "AMOA / Conduite du changement" && ls.count === "5 / 10 projets", `${ls.cards.length} / ${ls.radio}`);
+check("Projets : « Tout effacer (1) » et pastille retirable", ls.clear === "Tout effacer (1)" && ls.pills.join() === "AMOA / Conduite du changement", `${ls.clear} / ${ls.pills.join()}`);
 check("Projets : options à 0 résultat grisées (pas masquées)", ls.disabled > 0, `${ls.disabled} désactivées`);
-await list.goto(`${ORIGIN}/projets?profil=ba&tri=key`, { waitUntil: "networkidle0" });
-ls = await listState();
-check("Projets : tri « projets clés d'abord » (BA)", ls.badges.length === 3 && ls.cards.slice(0, 3).join("|") === ls.badges.join("|") && ls.cards[0].startsWith("Modélisation d'une brasserie"), ls.badges.join(" | "));
+check("Projets : tri « projets clés d'abord » par défaut avec un profil (BA)", ls.badges.length === 3 && ls.cards.slice(0, 3).join("|") === ls.badges.join("|") && ls.cards[0].startsWith("Diagnostic organisationnel") && ls.cards[1].startsWith("Modélisation d'une brasserie") && ls.cards[2] === "ChillZone", ls.badges.join(" | "));
+await list.select("main select", "recent");
+await sleep(300);
+check("Projets : « plus récents » reste possible avec un profil", list.url().includes("tri=recent") && (await list.$eval("main select", (el) => el.value)) === "recent", list.url());
 await list.goto(`${ORIGIN}/projets?profil=pmo&cadre=but`, { waitUntil: "networkidle0" });
 ls = await listState();
 check("Projets : « et » entre sections (PMO + BUT)", ls.cards.length === 3 && ls.cards.every((c) => ["ChillZone", "Links Awordkening", "PimpMyPaids"].includes(c)), ls.cards.join(" | "));
@@ -281,7 +284,7 @@ check("Projets : retirer une pastille retire le filtre", !list.url().includes("u
 await list.evaluate(() => [...document.querySelectorAll("main aside button")].find((b) => b.textContent.startsWith("Tout effacer ("))?.click());
 await sleep(300);
 ls = await listState();
-check("Projets : « Tout effacer » retire tous les filtres", ls.cards.length === 14 && list.url().endsWith("/projets"), list.url());
+check("Projets : « Tout effacer » retire tous les filtres", ls.cards.length === 10 && list.url().endsWith("/projets"), list.url());
 await list.goto(`${ORIGIN}/projets?profil=po&competence=business-analysis`, { waitUntil: "networkidle0" });
 ls = await listState();
 const emptyClear = await list.evaluate(() => Boolean([...document.querySelectorAll("main button")].find((b) => b.textContent === "Tout effacer")));
@@ -329,28 +332,17 @@ await list.keyboard.press("Escape");
 await sleep(200);
 const mobileClosed = await list.evaluate(() => !document.querySelector("main aside[role=dialog]"));
 check("Mobile : bouton « Filtres (1) », panneau masqué", !mobileBefore.asideVisible && mobileBefore.btn === "Filtres (1)", JSON.stringify(mobileBefore));
-check("Mobile : panneau depuis le bas + « Voir 4 projets »", mobileOpen.dialog && mobileOpen.show === "Voir 4 projets", JSON.stringify(mobileOpen));
+check("Mobile : panneau depuis le bas + « Voir 5 projets »", mobileOpen.dialog && mobileOpen.show === "Voir 5 projets", JSON.stringify(mobileOpen));
 check("Mobile : Échap ferme le panneau", mobileClosed);
 await list.setViewport({ width: 1440, height: 900 });
 await list.goto(`${ORIGIN}/projets`, { waitUntil: "networkidle0" });
-const toolsCheck = await list.evaluate(() => {
-  const openTools = [...document.querySelectorAll("main aside button[aria-expanded]")].find((b) => b.textContent.startsWith("Outils"));
-  openTools?.click();
-  return new Promise((r) => setTimeout(() => {
-    const region = document.getElementById(openTools?.getAttribute("aria-controls") ?? "");
-    const tools = [...(region?.querySelectorAll("label") ?? [])].filter((l) => l.querySelector("input[type=checkbox]")).map((l) => l.textContent.replace(/\d+$/, "").trim());
-    const skillLabels = [...document.querySelectorAll("main aside input[type=checkbox]")].map((i) => i.closest("label").textContent.replace(/\d+$/, "").trim()).filter((t) => !tools.includes(t));
-    r({ search: Boolean(region?.querySelector("input[type=search]")), tools, dup: tools.filter((t) => ["Python", "SQL", "Jira", "Figma", "Docker", "PHP"].includes(t)) });
-  }, 200));
-});
-check("Outils : barre de recherche", toolsCheck.search);
 const skillSections = await list.evaluate(() =>
   [...document.querySelectorAll("main aside button[aria-expanded]")].map((b) => ({ title: b.textContent.replace(/\d+$/, "").trim(), open: b.getAttribute("aria-expanded") })),
 );
 const business = skillSections.find((x) => x.title === "Compétences métier");
 const technical = skillSections.find((x) => x.title === "Compétences techniques");
 check("Compétences : deux catégories (métier ouverte, techniques repliée)", business?.open === "true" && technical?.open === "false", JSON.stringify(skillSections));
-check("Outils : aucun doublon avec les compétences", toolsCheck.tools.length > 0 && toolsCheck.dup.length === 0, toolsCheck.tools.join(", "));
+check("Projets : pas de filtre Outils", !skillSections.some((x) => x.title.startsWith("Outils")), skillSections.map((x) => x.title).join(", "));
 
 // 13. Phase 5 : référencement, polices, traduction
 const seoPage = await newPage("reduce");

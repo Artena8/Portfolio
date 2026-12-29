@@ -24,6 +24,7 @@
     ],
     "profiles": [
       "po",
+      "ba",
       "pmo"
     ],
     "tools": [
@@ -46,6 +47,7 @@
     "published": true,
     "image": {
       "src": "img/projets/chillzone.png",
+      "background": "#0b726e",
       "alt": {
         "fr": "Logo du projet ChillZone",
         "en": "Logo of the ChillZone project"
@@ -66,8 +68,8 @@
     },
     "caseStudy": {
       "context": {
-        "fr": "Projet mené avec le CIPEN et l'IUT en maîtrise d'ouvrage (MOA).",
-        "en": "Project run with the CIPEN and the IUT as project owners (business side)."
+        "fr": "Projet mené d'octobre 2024 à mars 2025 avec le CIPEN et l'IUT en maîtrise d'ouvrage (MOA) : une preuve de concept (POC) d'application mobile pour les étudiants, avec un back-office web.",
+        "en": "Project run from October 2024 to March 2025 with the CIPEN and the IUT as project owners (business side): a proof of concept (POC) of a mobile app for students, with a web back office."
       },
       "role": {
         "fr": "Product Owner et cheffe de projet, interface avec la MOA.",
@@ -75,8 +77,16 @@
       },
       "approach": [
         {
-          "fr": "Recueil et formalisation du besoin du CIPEN et de l'IUT : cahier des charges fonctionnel.",
-          "en": "Gathered and formalised the CIPEN and IUT requirements: functional specifications."
+          "fr": "Un mois consacré au recueil du besoin : réunions avec la MOA et questionnaire envoyé à des membres de l'IUT.",
+          "en": "One month spent gathering requirements: meetings with the business owners and a questionnaire sent to members of the IUT."
+        },
+        {
+          "fr": "Identification des profils métier (utilisateur, restaurateur, administrateur, super-administrateur) et cahier des charges fonctionnel validé par la MOA.",
+          "en": "Identified the user profiles (user, caterer, administrator, super-administrator) and wrote functional specifications approved by the business owners."
+        },
+        {
+          "fr": "Arbitrage du périmètre avec la MOA : une foire aux questions à la place du chatbot, réalité augmentée reportée.",
+          "en": "Agreed the scope with the business owners: an FAQ instead of the chatbot, augmented reality postponed."
         },
         {
           "fr": "Cadrage : matrice RACI, matrice des risques, Gantt prévisionnel.",
@@ -89,6 +99,10 @@
         {
           "fr": "Backlog de 69 user stories en 8 epics, livré en 11 sprints.",
           "en": "Backlog of 69 user stories in 8 epics, delivered over 11 sprints."
+        },
+        {
+          "fr": "Passation : documentation technique et fonctionnelle, guide d'utilisation en vidéo.",
+          "en": "Handover: technical and functional documentation, video user guide."
         }
       ],
       "deliverables": [
@@ -106,8 +120,12 @@
         }
       ],
       "outcome": {
-        "fr": "197 tickets Jira terminés sur 200, dont 58 portés personnellement.",
-        "en": "197 of 200 Jira tickets completed, 58 of them owned personally."
+        "fr": "197 tickets Jira terminés sur 200, dont 58 portés personnellement. Les fonctionnalités essentielles ont été développées et intégrées dans le POC. J'ai appris que le contact avec le client est essentiel : nous avons repris le travail existant pour coller aux attentes de la MOA et rendre l'étude de faisabilité plus claire. J'ai aussi progressé sur Jira et Confluence.",
+        "en": "197 of 200 Jira tickets completed, 58 of them owned personally. The essential features were developed and integrated into the POC. I learned that contact with the client is essential: we reworked the existing material to match the business owners' expectations and make the feasibility study clearer. I also improved my Jira and Confluence skills."
+      },
+      "problem": {
+        "fr": "Mieux utiliser les espaces de l'IUT et simplifier le quotidien des étudiants, à partir d'un cahier des charges à redéfinir et avec une MOA renouvelée en début de projet.",
+        "en": "Make better use of the IUT's spaces and simplify students' daily life, starting from specifications that had to be redefined and with new business owners at the start of the project."
       }
     }
   },
@@ -147,18 +165,30 @@
       "Umami"
     ],
     "summary": {
-      "fr": "Site de recettes de cuisine que j'ai créé et que je fais vivre : en production avec de vrais comptes utilisateurs, sur mon propre serveur (VPS).",
-      "en": "A recipe website I created and run: in production with real user accounts, on my own server (VPS)."
+      "fr": "Site de recettes que j'ai créé seule et que je fais évoluer avec les retours de bêta-testeurs. En ligne, avec de vrais comptes utilisateurs.",
+      "en": "A recipe website I created on my own and improve with beta testers' feedback. Live, with real user accounts."
     },
     "caseStudy": {
+      "context": {
+        "fr": "Projet personnel, mené du besoin au déploiement, avec un panel de 4 bêta-testeurs.",
+        "en": "Personal project, from need to deployment, with a panel of 4 beta testers."
+      },
+      "problem": {
+        "fr": "Repérer ce qui gêne vraiment les utilisateurs, puis décider quoi traiter en premier.",
+        "en": "Finding out what really gets in users' way, then deciding what to address first."
+      },
       "role": {
         "fr": "Créatrice du produit : Product Owner, développement full-stack et déploiement.",
         "en": "Product creator: Product Owner, full-stack development and deployment."
       },
       "approach": [
         {
-          "fr": "Priorisation du backlog, tri et qualification des bugs (QA).",
-          "en": "Backlog prioritisation, bug triage and qualification (QA)."
+          "fr": "Organiser une phase de bêta-test en août 2026, sur 8 évolutions et correctifs.",
+          "en": "Ran a beta-testing phase in August 2026, covering 8 improvements and fixes."
+        },
+        {
+          "fr": "Consigner chaque retour, puis le qualifier : type, gravité, reproductibilité et action prévue.",
+          "en": "Logged each piece of feedback, then qualified it: type, severity, reproducibility and planned action."
         },
         {
           "fr": "Développement d'une API FastAPI et d'un front Vite.",
@@ -177,9 +207,23 @@
           "en": "Accessibility audit against the RGAA (French accessibility standard)."
         }
       ],
+      "deliverables": [
+        {
+          "fr": "Site en production",
+          "en": "Live website"
+        },
+        {
+          "fr": "Tableau de suivi des retours",
+          "en": "Feedback tracking sheet"
+        },
+        {
+          "fr": "Liste de contrôles avant mise en ligne",
+          "en": "Pre-release checklist"
+        }
+      ],
       "outcome": {
-        "fr": "Produit en production, utilisé par de vrais comptes utilisateurs.",
-        "en": "Product in production, used by real user accounts."
+        "fr": "Site en ligne, avec de vrais comptes utilisateurs. La phase d'août a fait remonter 6 retours : 4 bugs et 2 points de friction, dont un bloquant sur le consentement aux e-mails.",
+        "en": "Website live, with real user accounts. The August phase brought in 6 pieces of feedback: 4 bugs and 2 friction points, including a blocking one on email consent."
       }
     },
     "published": true,
@@ -194,6 +238,17 @@
     "dates": {
       "fr": "2025 – 2026",
       "en": "2025 – 2026"
+    },
+    "image": {
+      "src": "img/projets/oolyo.png",
+      "background": "#9f2a2b",
+      "alt": {
+        "fr": "Logo du projet Oolyo",
+        "en": "Logo of the Oolyo project"
+      }
+    },
+    "links": {
+      "demo": "https://oolyo.fr"
     }
   },
   {
@@ -219,18 +274,87 @@
       "Figma"
     ],
     "summary": {
-      "fr": "Prototype Figma d'une interface de jeu, avec l'intégration d'un entretien UX.",
-      "en": "Figma prototype of a game interface, built on the findings of a UX interview."
+      "fr": "Prototype Figma d'un jeu de stratégie, testé auprès de 8 utilisateurs puis amélioré à partir de leurs retours.",
+      "en": "Figma prototype of a strategy game, tested with 8 users then improved based on their feedback."
     },
     "published": true,
     "skills": [
       "prototypage",
       "entretiens-utilisateurs"
-    ]
+    ],
+    "dates": {
+      "fr": "2026",
+      "en": "2026"
+    },
+    "image": {
+      "src": "img/projets/eg23.png",
+      "background": "#0275f9",
+      "alt": {
+        "fr": "Logo du projet Strat'UTT",
+        "en": "Logo of the Strat'UTT project"
+      }
+    },
+    "caseStudy": {
+      "context": {
+        "fr": "UE « Concevoir et développer des interfaces Homme-Machine » de l'UTT : concevoir les interfaces d'un jeu de stratégie en 1 contre 1 pour une entreprise fictive, sans développer le moteur du jeu.",
+        "en": "UTT course on designing and developing human-computer interfaces: design the interfaces of a one-on-one strategy game for a fictional company, without building the game engine."
+      },
+      "problem": {
+        "fr": "Afficher beaucoup d'informations (20 combattants par joueur, 6 caractéristiques chacun, 5 zones de combat) tout en restant clair pour des personnes sans expérience du jeu vidéo.",
+        "en": "Display a lot of information (20 fighters per player, 6 attributes each, 5 combat zones) while staying clear for people with no gaming experience."
+      },
+      "role": {
+        "fr": "Responsable de la mise en place des composants et des variables sur Figma. Le reste a été un travail d'équipe avec ma binôme.",
+        "en": "In charge of setting up the components and variables in Figma. The rest was teamwork with my project partner."
+      },
+      "approach": [
+        {
+          "fr": "Analyse des attendus et diagrammes d'activités.",
+          "en": "Analysed the requirements and drew activity diagrams."
+        },
+        {
+          "fr": "Direction artistique pixel art et choix ergonomiques : lois de la Gestalt, contrastes vérifiés selon les WCAG 2.1.",
+          "en": "Pixel art direction and ergonomic choices: Gestalt laws, contrasts checked against WCAG 2.1."
+        },
+        {
+          "fr": "Prototype interactif sur Figma, avec composants réutilisables et variables.",
+          "en": "Interactive Figma prototype, with reusable components and variables."
+        },
+        {
+          "fr": "Tests avec 8 utilisateurs : observation d'une partie complète, temps mesuré par écran, puis questionnaire.",
+          "en": "Tests with 8 users: observation of a full game, time measured per screen, then a questionnaire."
+        },
+        {
+          "fr": "Corrections : règles affichées par défaut et désactivables, aide plus visible, carte de combat refaite en pixel art.",
+          "en": "Fixes: rules shown by default and easy to turn off, more visible help, combat map redrawn in pixel art."
+        }
+      ],
+      "deliverables": [
+        {
+          "fr": "13 maquettes",
+          "en": "13 mock-ups"
+        },
+        {
+          "fr": "Prototype Figma interactif",
+          "en": "Interactive Figma prototype"
+        },
+        {
+          "fr": "Deux rapports : conception, puis prototype et évaluation utilisateur",
+          "en": "Two reports: design, then prototype and user evaluation"
+        }
+      ],
+      "outcome": {
+        "fr": "Graphismes notés 4,5/5 en moyenne. Les tests ont aussi montré que l'écran de paramétrage était trop chargé et que l'aide passait inaperçue. J'ai surtout appris à tirer parti des retours de tests UI/UX.",
+        "en": "Graphics rated 4.5/5 on average. The tests also showed that the setup screen was too busy and that the help went unnoticed. Above all, I learned how to make use of feedback from UI/UX tests."
+      }
+    }
   },
   {
     "slug": "if14",
-    "title": "Modélisation d'une brasserie artisanale – recueil des besoins terrain",
+    "title": {
+      "fr": "Modélisation d'une brasserie artisanale – recueil des besoins terrain",
+      "en": "Modelling a craft brewery: gathering requirements in the field"
+    },
     "course": "IF14",
     "period": "UTT1",
     "dates": {
@@ -336,8 +460,8 @@
     "period": "UTT1",
     "type": "academique",
     "team": {
-      "fr": "Équipe de 6",
-      "en": "Team of 6"
+      "fr": "Équipe de 5",
+      "en": "Team of 5"
     },
     "roles": [
       {
@@ -349,8 +473,8 @@
       "ba"
     ],
     "summary": {
-      "fr": "Étude du lien entre pollution de l'air et maladies respiratoires (197 pays, entre 1980 et 2022) pour un commanditaire simulé, l'ARS, selon la méthode CRISP-DM.",
-      "en": "Study of the link between air pollution and respiratory diseases (197 countries, 1980 to 2022) for a simulated client, the regional health agency (ARS), using the CRISP-DM method."
+      "fr": "Aider une agence de santé à repérer les zones et les polluants prioritaires : étude du lien entre pollution de l'air et maladies respiratoires dans 197 pays, de 1980 à 2022.",
+      "en": "Helping a health agency identify priority areas and pollutants: a study of the link between air pollution and respiratory diseases in 197 countries, from 1980 to 2022."
     },
     "published": true,
     "skills": [
@@ -367,8 +491,12 @@
     ],
     "caseStudy": {
       "context": {
-        "fr": "Étude du lien entre pollution de l'air et maladies respiratoires (197 pays, entre 1980 et 2022) pour un commanditaire simulé, l'ARS.",
-        "en": "Study of the link between air pollution and respiratory diseases (197 countries, 1980 to 2022) for a simulated client, the regional health agency (ARS)."
+        "fr": "Projet de l'UE NF21, mené selon la méthode CRISP-DM pour un commanditaire simulé, l'Agence régionale de santé (ARS).",
+        "en": "Project for the NF21 course, following the CRISP-DM method for a simulated client, the regional health agency (ARS)."
+      },
+      "problem": {
+        "fr": "Quelle est la relation entre la pollution de l'air et les maladies respiratoires dans le monde, et où agir en priorité ?",
+        "en": "What is the relationship between air pollution and respiratory diseases worldwide, and where should action come first?"
       },
       "role": {
         "fr": "Business analyst : phase de compréhension du besoin métier (Business Understanding) et recherche des données.",
@@ -376,15 +504,44 @@
       },
       "approach": [
         {
-          "fr": "Méthode CRISP-DM.",
-          "en": "CRISP-DM method."
+          "fr": "Traduire la question métier en quatre objectifs : diagnostiquer, expliquer, prédire, recommander.",
+          "en": "Turned the business question into four goals: diagnose, explain, predict, recommend."
+        },
+        {
+          "fr": "Cadrer l'étude : parties prenantes, enjeux, indicateurs et périmètre (9 polluants, 5 maladies).",
+          "en": "Scoped the study: stakeholders, issues, indicators and coverage (9 pollutants, 5 diseases)."
+        },
+        {
+          "fr": "Rechercher les données : émissions (EDGAR, Commission européenne) et santé (Global Burden of Disease, IHME).",
+          "en": "Sourced the data: emissions (EDGAR, European Commission) and health (Global Burden of Disease, IHME)."
+        },
+        {
+          "fr": "En équipe : croisement des données par pays et par année, analyse exploratoire, puis comparaison de modèles prédictifs.",
+          "en": "As a team: matched the data by country and year, explored it, then compared predictive models."
         }
-      ]
+      ],
+      "deliverables": [
+        {
+          "fr": "Rapport d'étude complet",
+          "en": "Full study report"
+        },
+        {
+          "fr": "6 chaînes de valorisation des données",
+          "en": "6 data value chains"
+        }
+      ],
+      "outcome": {
+        "fr": "L'étude montre des corrélations entre certains polluants et la mortalité respiratoire, surtout pour le cancer du poumon et la BPCO. Elle en précise aussi les limites : une corrélation ne prouve pas une cause, et les modèles sont peu fiables hors des valeurs connues.",
+        "en": "The study shows correlations between some pollutants and respiratory mortality, mainly for lung cancer and COPD. It also states its limits: correlation does not prove causation, and the models are unreliable outside known values."
+      }
     }
   },
   {
     "slug": "if19",
-    "title": "Méthodes agiles en administration – étude organisationnelle",
+    "title": {
+      "fr": "Diagnostic organisationnel : l'adoption des méthodes agiles",
+      "en": "Organisational diagnosis: the adoption of agile methods"
+    },
     "course": "IF19",
     "period": "UTT3",
     "type": "academique",
@@ -403,13 +560,14 @@
       "pmo"
     ],
     "summary": {
-      "fr": "Analyse de l'adoption des méthodes agiles dans une administration publique, de ses freins et des leviers d'adaptation.",
-      "en": "Analysis of how agile methods are adopted in a public administration, the obstacles and the levers for adapting them."
+      "fr": "Pourquoi une méthode de travail prend-elle, ou non, dans une organisation ? Analyse des zones d'incertitude, des freins et des leviers d'adaptation.",
+      "en": "Why does a working method take hold in an organisation, or fail to? Analysis of zones of uncertainty, obstacles and levers for adaptation."
     },
     "published": true,
     "skills": [
       "agilite",
-      "documentation"
+      "documentation",
+      "conduite-changement"
     ],
     "dates": {
       "fr": "2026",
@@ -417,7 +575,53 @@
     },
     "tools": [
       "Suite Office"
-    ]
+    ],
+    "caseStudy": {
+      "context": {
+        "fr": "UE « Diagnostic organisationnel » de l'UTT, automne 2026 : réaliser en groupe le diagnostic sociologique d'une organisation réelle avec la grille Structure, Interactions, Cultures (SIC), puis le restituer en une soutenance d'environ 10 minutes.",
+        "en": "UTT course \"Organisational diagnosis\", autumn 2026: carry out a group sociological diagnosis of a real organisation using the Structure, Interactions, Cultures (SIC) framework, then present it in a talk of about 10 minutes."
+      },
+      "problem": {
+        "fr": "Comprendre pourquoi une méthode de travail prend, ou non, dans une organisation, en comparant le travail prescrit et le travail réel.",
+        "en": "Understand why a working method takes hold in an organisation, or fails to, by comparing prescribed work with actual work."
+      },
+      "role": {
+        "fr": "J'ai construit et présenté le cœur de la démonstration : les trois fils d'analyse et la réponse à la question de départ.",
+        "en": "I built and presented the core of the demonstration: the three lines of analysis and the answer to the initial question."
+      },
+      "approach": [
+        {
+          "fr": "Partir d'une énigme observée sur le terrain pour poser une question.",
+          "en": "Started from a puzzle observed in the field to frame a question."
+        },
+        {
+          "fr": "Analyser avec la grille SIC, les configurations de Mintzberg, le travail prescrit et le travail réel, les identités au travail de Sainsaulieu et la régulation sociale de Reynaud.",
+          "en": "Analysed it with the SIC framework, Mintzberg's configurations, prescribed versus actual work, Sainsaulieu's identities at work and Reynaud's social regulation theory."
+        },
+        {
+          "fr": "Construire une démonstration en trois liens de cause à effet.",
+          "en": "Built a demonstration based on three cause-and-effect links."
+        },
+        {
+          "fr": "Établir un pronostic, avec ses scénarios et ses risques.",
+          "en": "Drew up a prognosis, with its scenarios and risks."
+        }
+      ],
+      "deliverables": [
+        {
+          "fr": "Diagnostic organisationnel complet",
+          "en": "Full organisational diagnosis"
+        },
+        {
+          "fr": "Soutenance orale",
+          "en": "Oral presentation"
+        }
+      ],
+      "outcome": {
+        "fr": "Les conclusions restent confidentielles. J'ai appris à prendre de la distance avec le terrain : relier chaque constat à un concept, raconter une démonstration causale, et décrire des positions plutôt que prêter des intentions.",
+        "en": "The conclusions remain confidential. I learned to step back from the field: linking each finding to a concept, telling a causal story, and describing positions rather than assuming intentions."
+      }
+    }
   },
   {
     "slug": "pimpmypaids",
@@ -462,6 +666,7 @@
     "published": true,
     "image": {
       "src": "img/projets/pimpmypaids.png",
+      "background": "#009cb0",
       "alt": {
         "fr": "Logo du projet PimpMyPaids",
         "en": "Logo of the PimpMyPaids project"
@@ -475,24 +680,54 @@
       "php"
     ],
     "caseStudy": {
+      "context": {
+        "fr": "Projet de deuxième année de BUT : un portail web de suivi des paiements par carte bancaire pour des entreprises et des commerçants.",
+        "en": "Second-year BUT project: a web portal for companies and retailers to track card payments."
+      },
+      "problem": {
+        "fr": "Donner à trois profils (commerçant, Product Owner, administrateur) un accès adapté à leurs droits, pour suivre la trésorerie, les remises et les impayés.",
+        "en": "Give three profiles (retailer, Product Owner, administrator) access suited to their rights, to track cash flow, remittances and unpaid transactions."
+      },
       "role": {
         "fr": "Scrum Master et développeuse front, dans une équipe de 5.",
         "en": "Scrum Master and front-end developer, in a team of 5."
       },
       "approach": [
         {
-          "fr": "Backlog et user stories sous Jira.",
-          "en": "Backlog and user stories in Jira."
+          "fr": "Cadrage : note d'intention, matrices RACI, SWOT et pouvoir-intérêt, Gantt.",
+          "en": "Scoping: statement of intent, RACI, SWOT and power-interest matrices, Gantt chart."
         },
         {
-          "fr": "Planification des sprints.",
-          "en": "Sprint planning."
+          "fr": "Backlog découpé en 7 epics et user stories sous Jira.",
+          "en": "Backlog split into 7 epics and user stories in Jira."
+        },
+        {
+          "fr": "Planification des sprints, avec estimation en planning poker.",
+          "en": "Sprint planning, with planning poker estimates."
         },
         {
           "fr": "Tests croisés avant chaque démo.",
           "en": "Peer testing before each demo."
         }
-      ]
+      ],
+      "deliverables": [
+        {
+          "fr": "Portail web",
+          "en": "Web portal"
+        },
+        {
+          "fr": "Dossier de conception technique",
+          "en": "Technical design document"
+        },
+        {
+          "fr": "Guide utilisateur en vidéo",
+          "en": "Video user guide"
+        }
+      ],
+      "outcome": {
+        "fr": "Fonctionnalités demandées livrées : 103 tickets et 248 story points. J'ai appris à travailler en groupe et à faciliter le travail des développeurs, avec mes premières automatisations Jira pour éviter les tâches inutiles (muda).",
+        "en": "Requested features delivered: 103 tickets and 248 story points. I learned to work in a group and to make developers' work easier, with my first Jira automations to avoid unnecessary tasks (muda)."
+      }
     }
   },
   {
@@ -527,7 +762,9 @@
       "Python",
       "Java",
       "C",
-      "SQL"
+      "SQL",
+      "MySQL",
+      "PHPMailer"
     ],
     "summary": {
       "fr": "« Links Awordkening : Where Words Unite ! » est un jeu en ligne dans lequel vous devez défier votre esprit avec des chaînes de mots et explorer un monde de mots similaires pour relever le défi ultime du langage !",
@@ -539,12 +776,15 @@
     "published": true,
     "image": {
       "src": "img/projets/links-awordkening.png",
+      "background": "#dcebdf",
       "alt": {
         "fr": "Logo du projet Links Awordkening",
         "en": "Logo of the Links Awordkening project"
       }
     },
     "skills": [
+      "agilite",
+      "cadrage",
       "outils-gestion-projet",
       "prototypage",
       "js-ts",
@@ -554,29 +794,96 @@
       "c",
       "sql",
       "ci-cd"
-    ]
+    ],
+    "team": {
+      "fr": "Équipe de 4",
+      "en": "Team of 4"
+    },
+    "dates": {
+      "fr": "2023 – 2024",
+      "en": "2023 – 2024"
+    },
+    "caseStudy": {
+      "context": {
+        "fr": "Projet de deuxième année de BUT, mené sur une année en 5 sprints : créer un jeu web multijoueur où l'on relie deux mots par une chaîne de mots similaires.",
+        "en": "Second-year BUT project, run over one year in 5 sprints: build a multiplayer web game where players link two words through a chain of similar words."
+      },
+      "problem": {
+        "fr": "Faire fonctionner ensemble des modules écrits dans plusieurs langages (C, Java, PHP, React), avec des cours arrivés tard et des délais serrés.",
+        "en": "Make modules written in several languages (C, Java, PHP, React) work together, with late classes and tight deadlines."
+      },
+      "role": {
+        "fr": "Scrum Master : organisation du travail, coordination et suivi sur Jira. Graphiste : conception visuelle des interfaces. Développeuse : responsable du module C, qui calcule la similarité entre les mots, et contribution au front-end React.",
+        "en": "Scrum Master: work organisation, coordination and tracking in Jira. Graphic designer: visual design of the interfaces. Developer: in charge of the C module, which computes word similarity, and contributor to the React front end."
+      },
+      "approach": [
+        {
+          "fr": "Cadrage : note d'intention, matrices RACI et SWOT, Gantt prévisionnel.",
+          "en": "Scoping: statement of intent, RACI and SWOT matrices, forecast Gantt chart."
+        },
+        {
+          "fr": "Suivi par sprints sur Jira et comptes rendus d'avancement réguliers.",
+          "en": "Sprint tracking in Jira and regular progress reports."
+        },
+        {
+          "fr": "Au second semestre, refonte complète du front-end en React, plus ergonomique.",
+          "en": "In the second semester, full rebuild of the front end in React, with better usability."
+        },
+        {
+          "fr": "Périmètre réduit pour tenir les délais : solveur et version mobile, prévus en option, abandonnés.",
+          "en": "Scope reduced to meet deadlines: the optional solver and mobile version were dropped."
+        }
+      ],
+      "deliverables": [
+        {
+          "fr": "Jeu web multijoueur",
+          "en": "Multiplayer web game"
+        },
+        {
+          "fr": "Note d'intention",
+          "en": "Statement of intent"
+        },
+        {
+          "fr": "5 comptes rendus d'avancement",
+          "en": "5 progress reports"
+        }
+      ],
+      "outcome": {
+        "fr": "Jeu jouable, mis en ligne à la fin du projet, avec des ajustements mineurs restants. J'ai appris à coordonner une équipe tout en comprenant les contraintes techniques et fonctionnelles d'une application web.",
+        "en": "Playable game, put online at the end of the project, with minor adjustments remaining. I learned to coordinate a team while understanding the technical and functional constraints of a web application."
+      }
+    }
   },
   {
     "slug": "dashboard-cnil",
     "title": "Tableau de bord des contrôles de la CNIL",
     "period": "BUT2",
     "type": "academique",
-    "roles": [],
+    "roles": [
+      {
+        "fr": "Développeuse",
+        "en": "Developer"
+      }
+    ],
     "profiles": [
       "ba"
     ],
     "tools": [
       "PHP",
       "SQL",
-      "Python"
+      "Python",
+      "Excel",
+      "Highcharts",
+      "Leaflet"
     ],
     "summary": {
-      "fr": "Création d'un tableau de bord qui synthétise les données des contrôles de la CNIL sur 5 ans.",
-      "en": "Built a dashboard summarising 5 years of inspection data from the CNIL (French data protection authority)."
+      "fr": "Création d'un tableau de bord qui synthétise les données des contrôles de la CNIL sur 9 ans (2014 à 2022).",
+      "en": "Built a dashboard summarising 9 years (2014 to 2022) of inspection data from the CNIL (French data protection authority)."
     },
     "published": true,
     "image": {
       "src": "img/projets/dashboard-cnil.png",
+      "background": "#545454",
       "alt": {
         "fr": "Logo du projet Tableau de bord des contrôles de la CNIL",
         "en": "Logo of the Tableau de bord des contrôles de la CNIL project"
@@ -587,41 +894,47 @@
       "sql",
       "php",
       "python"
-    ]
-  },
-  {
-    "slug": "backpack-hero",
-    "title": "Backpack Hero (remake)",
-    "period": "BUT1",
-    "type": "academique",
-    "roles": [],
-    "profiles": [],
-    "tools": [
-      "Java"
     ],
-    "summary": {
-      "fr": "Remake d'un jeu roguelike : le joueur parcourt un donjon avec son sac à dos et affronte les monstres grâce à ses trésors.",
-      "en": "Remake of a roguelike game: the player explores a dungeon with their backpack and fights monsters using their treasures."
-    },
-    "links": {
-      "repo": "https://github.com/InkyYuu/Backpack-Hero"
-    },
-    "published": true,
     "team": {
-      "fr": "Binôme",
-      "en": "Pair project"
+      "fr": "Équipe de 4",
+      "en": "Team of 4"
     },
-    "image": {
-      "src": "img/projets/backpack-hero.png",
-      "alt": {
-        "fr": "Logo du projet Backpack Hero (remake)",
-        "en": "Logo of the Backpack Hero (remake) project"
+    "dates": {
+      "fr": "2024",
+      "en": "2024"
+    },
+    "caseStudy": {
+      "context": {
+        "fr": "Projet web de deuxième année de BUT : rendre lisibles les données publiques des contrôles de la CNIL.",
+        "en": "Second-year BUT web project: make public data on CNIL inspections easy to read."
+      },
+      "problem": {
+        "fr": "Les fichiers changeaient de structure selon les années et contenaient des doublons, des erreurs et des lieux ambigus.",
+        "en": "The files changed structure from year to year and contained duplicates, errors and ambiguous locations."
+      },
+      "role": {
+        "fr": "Graphiques statistiques, en duo, et filtres interactifs, à trois, côté front et back.",
+        "en": "Statistical charts, in a pair, and interactive filters, in a group of three, on the front and back end."
+      },
+      "approach": [
+        {
+          "fr": "Nettoyage et uniformisation des données.",
+          "en": "Cleaned and standardised the data."
+        },
+        {
+          "fr": "Conversion des lieux en coordonnées GPS avec Python, puis vérification manuelle des cas ambigus.",
+          "en": "Converted locations to GPS coordinates with Python, then checked ambiguous cases by hand."
+        },
+        {
+          "fr": "Carte interactive, 4 graphiques et filtres par année, secteur, type de contrôle et lieu.",
+          "en": "Interactive map, 4 charts and filters by year, sector, inspection type and location."
+        }
+      ],
+      "outcome": {
+        "fr": "Toutes les fonctionnalités demandées ont été livrées.",
+        "en": "All requested features were delivered."
       }
-    },
-    "skills": [
-      "java",
-      "poo-mvc"
-    ]
+    }
   },
   {
     "slug": "splaaatball",
@@ -644,7 +957,10 @@
     ],
     "profiles": [],
     "tools": [
-      "Python"
+      "Python",
+      "cProfile",
+      "Memray",
+      "memory-profiler"
     ],
     "summary": {
       "fr": "Jeu « Guerre de territoire » implémenté en Python pour 2 joueurs. Placez vos pions de couleur pour recouvrir un maximum l'écran et gagner la partie !",
@@ -660,116 +976,43 @@
     },
     "image": {
       "src": "img/projets/splaaatball.png",
+      "background": "#d9ddf5",
       "alt": {
         "fr": "Logo du projet Splaaatball",
         "en": "Logo of the Splaaatball project"
       }
     },
     "skills": [
-      "python"
-    ]
-  },
-  {
-    "slug": "graphes-automates",
-    "title": "Graphes & Automates",
-    "period": "BUT1",
-    "type": "academique",
-    "roles": [],
-    "profiles": [],
-    "tools": [
-      "Python"
+      "python",
+      "poo-mvc"
     ],
-    "summary": {
-      "fr": "Implémentation en Python des principaux algorithmes de graphes pour explorer un programme.",
-      "en": "Python implementation of the main graph algorithms to explore a program."
-    },
-    "links": {
-      "repo": "https://github.com/InkyYuu/Graphes"
-    },
-    "published": true,
-    "team": {
-      "fr": "Binôme",
-      "en": "Pair project"
-    },
-    "image": {
-      "src": "img/projets/graphes-automates.svg",
-      "alt": {
-        "fr": "Logo du projet Graphes & Automates",
-        "en": "Logo of the Graphes & Automates project"
+    "caseStudy": {
+      "context": {
+        "fr": "Jeu créé en première année de BUT, repris en binôme en 2024 – 2025 pour améliorer la qualité du code.",
+        "en": "Game created in the first year of the BUT, revisited as a pair in 2024 – 2025 to improve code quality."
+      },
+      "problem": {
+        "fr": "Des images chargées plusieurs fois, du code répétitif et des structures de données peu lisibles.",
+        "en": "Images loaded several times, repetitive code and data structures that were hard to read."
+      },
+      "approach": [
+        {
+          "fr": "Mesure des performances avec cProfile, Memray et memory-profiler.",
+          "en": "Measured performance with cProfile, Memray and memory-profiler."
+        },
+        {
+          "fr": "Réécriture ciblée : objets dédiés, chargement des images et calcul des scores.",
+          "en": "Targeted rewrite: dedicated objects, image loading and score calculation."
+        },
+        {
+          "fr": "Nouvelle mesure sur une partie comparable.",
+          "en": "Measured again on a comparable game."
+        }
+      ],
+      "outcome": {
+        "fr": "Pic de mémoire réduit de 141 à 123,4 Mo (Memray).",
+        "en": "Peak memory reduced from 141 to 123.4 MB (Memray)."
       }
-    },
-    "skills": [
-      "python"
-    ]
-  },
-  {
-    "slug": "site-unesco-grenade",
-    "title": "Site web Grenade (UNESCO)",
-    "period": "BUT1",
-    "type": "academique",
-    "roles": [],
-    "profiles": [],
-    "tools": [
-      "HTML",
-      "CSS",
-      "PHP",
-      "JavaScript"
-    ],
-    "summary": {
-      "fr": "Site web réalisé pour un projet de revalorisation d'un site UNESCO de la péninsule Ibérique.",
-      "en": "Website built for a project promoting a UNESCO site on the Iberian Peninsula."
-    },
-    "links": {
-      "repo": "https://github.com/FC-FLEM/SAE-UNESCO-RENDU-1"
-    },
-    "published": true,
-    "image": {
-      "src": "img/projets/site-unesco-grenade.png",
-      "alt": {
-        "fr": "Logo du projet Site web Grenade (UNESCO)",
-        "en": "Logo of the Site web Grenade (UNESCO) project"
-      }
-    },
-    "skills": [
-      "integration",
-      "php"
-    ]
-  },
-  {
-    "slug": "script-comptabilite",
-    "title": "Script de comptabilité",
-    "period": "perso",
-    "type": "perso",
-    "roles": [],
-    "profiles": [],
-    "tools": [
-      "Python"
-    ],
-    "summary": {
-      "fr": "Programmes Python pour calculer l'amortissement linéaire et dégressif et établir la balance, formatés pour un affichage sur calculatrice.",
-      "en": "Python programs that compute straight-line and declining-balance depreciation and draw up the trial balance, formatted for a calculator display."
-    },
-    "links": {
-      "repo": "https://github.com/InkyYuu/Comptabilite"
-    },
-    "published": true,
-    "team": {
-      "fr": "Binôme",
-      "en": "Pair project"
-    },
-    "dates": {
-      "fr": "2023",
-      "en": "2023"
-    },
-    "image": {
-      "src": "img/projets/script-comptabilite.png",
-      "alt": {
-        "fr": "Logo du projet Script de comptabilité",
-        "en": "Logo of the Script de comptabilité project"
-      }
-    },
-    "skills": [
-      "python"
-    ]
+    }
   }
 ]
